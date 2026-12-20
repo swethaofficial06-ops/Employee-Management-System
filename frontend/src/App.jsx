@@ -1,5 +1,39 @@
 import { useEffect, useState } from "react";
 import "./App.css";
+// ANIMATED NUMBER COUNTER
+function AnimatedCounter({ value }) {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    const target = Number(value) || 0;
+    const duration = 1200;
+    let startTime = null;
+    let animationFrame;
+
+    const animate = (currentTime) => {
+      if (!startTime) startTime = currentTime;
+
+      const progress = Math.min(
+        (currentTime - startTime) / duration,
+        1
+      );
+
+      const easedProgress = 1 - Math.pow(1 - progress, 3);
+
+      setCount(Math.round(target * easedProgress));
+
+      if (progress < 1) {
+        animationFrame = requestAnimationFrame(animate);
+      }
+    };
+
+    animationFrame = requestAnimationFrame(animate);
+
+    return () => cancelAnimationFrame(animationFrame);
+  }, [value]);
+
+  return <>{count}</>;
+}
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 
@@ -28,6 +62,10 @@ function App() {
   const [totalEmployees, setTotalEmployees] = useState(0);
   const [activeEmployees, setActiveEmployees] = useState(0);
   const [inactiveEmployees, setInactiveEmployees] = useState(0);
+  const activePercentage =
+  totalEmployees > 0
+    ? Math.round((activeEmployees / totalEmployees) * 100)
+    : 0;
 
   // SEARCH
   const [search, setSearch] = useState("");
@@ -238,7 +276,21 @@ function App() {
   }
 
   return (
-    <div className="dashboard">
+  <div className="app">
+
+    {/* BACKGROUND ANIMATIONS */}
+    <div className="extra-pink-background">
+      <span className="pink-orb orb-one"></span>
+      <span className="pink-orb orb-two"></span>
+      <span className="pink-orb orb-three"></span>
+      <span className="pink-orb orb-four"></span>
+      <span className="pink-ring ring-one"></span>
+      <span className="pink-ring ring-two"></span>
+      <span className="pink-light light-one"></span>
+      <span className="pink-light light-two"></span>
+      <span className="pink-light light-three"></span>
+    </div>
+
 
       {/* SIDEBAR */}
       <aside className="sidebar">
@@ -290,6 +342,14 @@ function App() {
 
       {/* MAIN CONTENT */}
       <main className="main-content">
+        <div className="dashboard-bg-animation">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
 
         <header className="topbar">
 
@@ -310,6 +370,52 @@ function App() {
 
         {/* STATISTICS */}
         <section className="stats-grid">
+          <section className="activity-progress-card">
+  <div className="progress-info">
+    <h2>Employee Activity</h2>
+    <p>Active employee performance overview</p>
+  </div>
+
+  <div className="progress-ring-wrapper">
+    <svg className="progress-ring" viewBox="0 0 140 140">
+      <circle
+        className="progress-ring-bg"
+        cx="70"
+        cy="70"
+        r="58"
+      />
+
+      <circle
+        className="progress-ring-fill"
+        cx="70"
+        cy="70"
+        r="58"
+        style={{
+          strokeDasharray: 364.42,
+          strokeDashoffset:
+            364.42 - (364.42 * activePercentage) / 100,
+        }}
+      />
+    </svg>
+
+    <div className="progress-ring-text">
+      <strong>{activePercentage}%</strong>
+      <span>Active</span>
+    </div>
+  </div>
+
+  <div className="progress-details">
+    <div>
+      <span className="progress-dot active-dot"></span>
+      Active: {activeEmployees}
+    </div>
+
+    <div>
+      <span className="progress-dot inactive-dot"></span>
+      Inactive: {inactiveEmployees}
+    </div>
+  </div>
+</section>
 
           <div className="stat-card total-card">
             <div className="stat-top">
@@ -317,7 +423,9 @@ function App() {
               <div className="stat-icon">♙</div>
             </div>
 
-            <h2>{totalEmployees}</h2>
+            <h2>
+  <AnimatedCounter value={totalEmployees} />
+</h2>
             <p>Registered employees</p>
           </div>
 
@@ -327,7 +435,9 @@ function App() {
               <div className="stat-icon">✓</div>
             </div>
 
-            <h2>{activeEmployees}</h2>
+            <h2>
+  <AnimatedCounter value={activeEmployees} />
+</h2>
             <p>Currently active</p>
           </div>
 
@@ -337,7 +447,9 @@ function App() {
               <div className="stat-icon">◷</div>
             </div>
 
-            <h2>{inactiveEmployees}</h2>
+            <h2>
+  <AnimatedCounter value={inactiveEmployees} />
+</h2>
             <p>Currently inactive</p>
           </div>
 

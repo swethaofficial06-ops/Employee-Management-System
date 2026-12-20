@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Production build
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor files
+.vscode/

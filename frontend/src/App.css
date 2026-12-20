@@ -1009,3 +1009,8959 @@ button, input, select {
     padding: 20px;
   }
 }
+/* =================================
+   ROSE PINK + WHITE + BURGUNDY
+================================= */
+
+:root {
+  --rose: #e879a8;
+  --rose-light: #fff0f5;
+  --burgundy: #70243f;
+  --white: #ffffff;
+  --background: #fff7fa;
+  --text-dark: #382532;
+}
+
+/* Main Background */
+body {
+  background: var(--background);
+  color: var(--text-dark);
+}
+
+/* Login Page */
+.login-container {
+  background: linear-gradient(135deg, #ffe4ef, #fbcfe8);
+}
+
+.login-form {
+  background: var(--white);
+  border: 1px solid #f5c5d8;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(112, 36, 63, 0.12);
+}
+
+.login-form h2 {
+  color: var(--burgundy);
+}
+
+.login-form button {
+  background: var(--rose);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+}
+
+.login-form button:hover {
+  background: var(--burgundy);
+}
+
+/* Dashboard */
+.dashboard,
+.main-content {
+  background: var(--background);
+}
+
+/* Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, #70243f, #4a1830);
+  color: var(--white);
+}
+
+.sidebar a,
+.sidebar button {
+  color: var(--white);
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+  background: rgba(232, 121, 168, 0.2);
+  color: #ffc4dc;
+}
+
+/* Dashboard Cards */
+.dashboard-card,
+.stat-card,
+.employee-card {
+  background: var(--white);
+  border: 1px solid #f5d7e3;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(112, 36, 63, 0.06);
+}
+
+/* Buttons */
+button.primary,
+.add-employee-btn {
+  background: var(--rose);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+}
+
+button.primary:hover,
+.add-employee-btn:hover {
+  background: var(--burgundy);
+}
+
+/* Employee Table */
+table {
+  background: var(--white);
+}
+
+thead {
+  background: #70243f;
+  color: var(--white);
+}
+
+tbody tr:hover {
+  background: var(--rose-light);
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  border: 1px solid #f0c4d5;
+  border-radius: 8px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(232, 121, 168, 0.15);
+}
+
+/* Modal */
+.modal-content,
+.employee-modal {
+  background: var(--white);
+  border: 1px solid #f5c5d8;
+  border-radius: 16px;
+}
+/* EMPLOYEE TABLE DESIGN */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+thead th {
+  background: #70243f;
+  color: #ffffff;
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+}
+
+tbody td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #f8dce7;
+  color: #382532;
+}
+
+tbody tr {
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background: #fff0f5;
+}
+
+/* Table Action Buttons */
+table button {
+  padding: 7px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+table button:hover {
+  opacity: 0.85;
+}
+/* ROSE PINK EMPLOYEE MODAL */
+
+.modal-content,
+.employee-modal {
+  background: #ffffff;
+  border: 1px solid #f3c4d7;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 15px 45px rgba(112, 36, 63, 0.15);
+}
+
+.modal-content h2,
+.employee-modal h2 {
+  color: #70243f;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.modal-content input,
+.modal-content select,
+.employee-modal input,
+.employee-modal select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #f0c4d5;
+  border-radius: 8px;
+  background: #fffafd;
+  box-sizing: border-box;
+}
+
+.modal-content input:focus,
+.modal-content select:focus,
+.employee-modal input:focus,
+.employee-modal select:focus {
+  border-color: #e879a8;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(232, 121, 168, 0.12);
+}
+
+.modal-content button,
+.employee-modal button {
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* DASHBOARD STATISTICS CARDS */
+
+.stat-card {
+  background: #ffffff;
+  border: 1px solid #f5d7e3;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 5px 20px rgba(112, 36, 63, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(112, 36, 63, 0.12);
+}
+
+.stat-card h3 {
+  color: #70243f;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.stat-card p {
+  color: #382532;
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+/* SIDEBAR NAVIGATION DESIGN */
+
+.sidebar {
+  background: linear-gradient(180deg, #70243f, #4a1830);
+  padding: 22px 14px;
+}
+
+.sidebar a,
+.sidebar button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffc4dc;
+  transform: translateX(4px);
+}
+/* PROFESSIONAL LOGIN PAGE */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff0f5, #fbcfe8);
+}
+
+.login-form {
+  width: 380px;
+  padding: 38px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #f5c5d8;
+  box-shadow: 0 20px 50px rgba(112, 36, 63, 0.12);
+}
+
+.login-form h2 {
+  color: #70243f;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #f0c4d5;
+  border-radius: 9px;
+  box-sizing: border-box;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 13px;
+  background: #70243f;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background: #e879a8;
+}
+/* DASHBOARD HEADER DESIGN */
+
+.dashboard-header {
+  background: #ffffff;
+  padding: 20px 25px;
+  border-radius: 14px;
+  border: 1px solid #f5d7e3;
+  box-shadow: 0 4px 15px rgba(112, 36, 63, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  color: #70243f;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.dashboard-header p {
+  color: #987587;
+  font-size: 14px;
+}
+
+.dashboard-header button {
+  background: #70243f;
+  color: #ffffff;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dashboard-header button:hover {
+  background: #e879a8;
+}
+/* EMPLOYEE SEARCH & FILTER */
+
+.search-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.search-container input,
+.search-container select {
+  padding: 12px 16px;
+  border: 1px solid #f0c4d5;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #382532;
+  font-size: 14px;
+}
+
+.search-container input:focus,
+.search-container select:focus {
+  outline: none;
+  border-color: #e879a8;
+  box-shadow: 0 0 0 3px rgba(232, 121, 168, 0.12);
+}
+
+.search-container input::placeholder {
+  color: #b18b9d;
+}
+/* GLOBAL BUTTON DESIGN */
+
+button {
+  transition: all 0.25s ease;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(232, 121, 168, 0.35);
+  outline-offset: 3px;
+}
+
+/* PRIMARY BUTTON */
+.primary-btn,
+.add-employee-btn {
+  background: #70243f;
+  color: #ffffff;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.primary-btn:hover,
+.add-employee-btn:hover {
+  background: #e879a8;
+  box-shadow: 0 5px 15px rgba(112, 36, 63, 0.18);
+}
+
+/* CANCEL BUTTON */
+.cancel-btn {
+  background: #fce7f0;
+  color: #70243f;
+  border: 1px solid #f5c5d8;
+  padding: 10px 18px;
+  border-radius: 9px;
+}
+
+.cancel-btn:hover {
+  background: #fbcfe8;
+}
+/* EMPLOYEE STATUS BADGES */
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.status-active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-inactive {
+  background: #fce7f0;
+  color: #70243f;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+/* RESPONSIVE EMPLOYEE DASHBOARD */
+
+@media screen and (max-width: 768px) {
+
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 12px;
+  }
+
+  .main-content {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .search-container {
+    flex-direction: column;
+  }
+
+  .search-container input,
+  .search-container select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .stat-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .login-form {
+    width: 90%;
+    max-width: 380px;
+    box-sizing: border-box;
+    padding: 25px;
+  }
+
+  table {
+    min-width: 650px;
+  }
+}
+/* ==================================
+   EMPLOYEE MANAGEMENT SYSTEM
+   PROFESSIONAL ANIMATIONS
+================================== */
+
+/* Page Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide Up Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide From Left */
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Zoom Animation */
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Login Animation */
+.login-container {
+  animation: fadeIn 0.7s ease;
+}
+
+.login-form {
+  animation: zoomIn 0.7s ease;
+}
+
+/* Dashboard Animation */
+.dashboard,
+.main-content {
+  animation: fadeIn 0.6s ease;
+}
+
+/* Sidebar Animation */
+.sidebar {
+  animation: slideFromLeft 0.6s ease;
+}
+
+/* Header Animation */
+.dashboard-header {
+  animation: slideUp 0.6s ease;
+}
+
+/* Statistics Cards Animation */
+.stat-card {
+  animation: slideUp 0.7s ease both;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.stat-card:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.stat-card:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+/* Employee Table Animation */
+table {
+  animation: fadeIn 0.8s ease;
+}
+
+tbody tr {
+  animation: slideUp 0.4s ease both;
+  transition: background 0.3s ease;
+}
+
+/* Button Hover Animation */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Card Hover Animation */
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(112, 36, 63, 0.12);
+}
+
+/* Modal Animation */
+.modal-content,
+.employee-modal {
+  animation: zoomIn 0.3s ease;
+}
+
+/* Input Focus Animation */
+input,
+select,
+textarea {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Respect Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* =================================
+   PROFESSIONAL LOADING ANIMATION
+================================= */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loadingPulse {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes loadingBounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+/* Loading Container */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+  gap: 15px;
+}
+
+/* Spinner */
+.loading-spinner {
+  width: 45px;
+  height: 45px;
+  border: 4px solid #fce7f0;
+  border-top: 4px solid #70243f;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* Loading Text */
+.loading-text {
+  color: #70243f;
+  font-size: 14px;
+  font-weight: 600;
+  animation: loadingPulse 1.5s ease infinite;
+}
+
+/* Three Loading Dots */
+.loading-dots {
+  display: flex;
+  gap: 7px;
+}
+
+.loading-dots span {
+  width: 9px;
+  height: 9px;
+  background: #e879a8;
+  border-radius: 50%;
+  animation: loadingBounce 1.2s infinite ease-in-out;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+/* =====================================
+   ADVANCED ANIMATION PACK
+===================================== */
+
+/* 1. Floating Animation */
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* 2. Gradient Animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 3. Glass Card Animation */
+@keyframes glassAppear {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0);
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(10px);
+    transform: scale(1);
+  }
+}
+
+/* 4. Icon Floating */
+@keyframes iconFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* 5. Notification Slide */
+@keyframes notificationSlide {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 6. Table Row Animation */
+@keyframes rowAppear {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 7. Image Zoom */
+@keyframes imageZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+/* 8. Input Focus */
+@keyframes inputGlow {
+  0% { box-shadow: 0 0 0 0 rgba(232, 121, 168, 0); }
+  100% { box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.15); }
+}
+
+/* 9. Dropdown Animation */
+@keyframes dropdownAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 10. Page Transition */
+@keyframes pageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 11. Button Ripple */
+@keyframes rippleEffect {
+  from {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* 12. Shimmer Loading */
+@keyframes shimmer {
+  0% { background-position: -500px 0; }
+  100% { background-position: 500px 0; }
+}
+
+/* Apply Animations */
+
+/* Dashboard Background */
+.dashboard {
+  background-size: 200% 200%;
+  animation: pageAppear 0.7s ease;
+}
+
+/* Floating Cards */
+.stat-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* Sidebar Links */
+.sidebar a,
+.sidebar button {
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+  padding-left: 22px;
+}
+
+/* Employee Rows */
+tbody tr {
+  animation: rowAppear 0.5s ease both;
+}
+
+/* Input Fields */
+input:focus,
+select:focus,
+textarea:focus {
+  animation: inputGlow 0.3s ease forwards;
+}
+
+/* Dropdown */
+select:focus {
+  transition: all 0.3s ease;
+}
+
+/* Notification */
+.notification,
+.toast {
+  animation: notificationSlide 0.5s ease;
+}
+
+/* Employee Modal */
+.modal-content,
+.employee-modal {
+  animation: glassAppear 0.4s ease;
+}
+
+/* Buttons */
+button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
+
+/* Shimmer Utility Class */
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    #fff0f5 25%,
+    #fbcfe8 50%,
+    #fff0f5 75%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+/* Floating Icon Utility Class */
+.floating-icon {
+  animation: iconFloat 2s ease-in-out infinite;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* ======================================
+   PREMIUM SAAS ANIMATION PACK - 03
+====================================== */
+
+/* 1. Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 2. Animated Gradient Border */
+@keyframes borderGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(232, 121, 168, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(232, 121, 168, 0.3);
+  }
+}
+
+/* 3. Card Shine */
+@keyframes shine {
+  from { transform: translateX(-150%); }
+  to { transform: translateX(150%); }
+}
+
+.stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  animation: borderGlow 1.5s infinite;
+}
+
+/* 4. Neon Button Glow */
+@keyframes buttonGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(232, 121, 168, 0);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(232, 121, 168, 0.35);
+  }
+}
+
+button:hover {
+  animation: buttonGlow 1.2s ease infinite;
+}
+
+/* 5. Sidebar Active Indicator */
+.sidebar a,
+.sidebar button {
+  position: relative;
+  overflow: hidden;
+}
+
+.sidebar a:hover::before,
+.sidebar button:hover::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  background: #ffc4dc;
+  border-radius: 5px;
+}
+
+/* 6. Table Highlight */
+tbody tr {
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+tbody tr:hover {
+  transform: translateX(3px);
+  background: #fff0f5;
+}
+
+/* 7. Modal Backdrop */
+.modal,
+.modal-overlay {
+  backdrop-filter: blur(5px);
+}
+
+/* 8. Notification Bounce */
+@keyframes notificationBounce {
+  0% { transform: translateY(-15px); opacity: 0; }
+  60% { transform: translateY(4px); opacity: 1; }
+  100% { transform: translateY(0); }
+}
+
+.notification,
+.toast {
+  animation: notificationBounce 0.5s ease;
+}
+
+/* 9. Status Badge Pulse */
+@keyframes badgePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(232, 121, 168, 0); }
+  50% { box-shadow: 0 0 0 5px rgba(232, 121, 168, 0.12); }
+}
+
+.status-badge {
+  animation: badgePulse 2.5s infinite;
+}
+
+/* 10. Avatar Hover */
+.avatar,
+.profile-avatar {
+  transition: transform 0.3s ease;
+}
+
+.avatar:hover,
+.profile-avatar:hover {
+  transform: scale(1.12) rotate(5deg);
+}
+
+/* 11. Floating Decorations */
+@keyframes decorationFloat {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-12px) rotate(5deg); }
+}
+
+.floating-decoration {
+  animation: decorationFloat 4s ease-in-out infinite;
+}
+
+/* 12. Text Reveal */
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-header h1 {
+  animation: textReveal 0.7s ease;
+}
+
+/* 13. Animated Divider */
+@keyframes dividerExpand {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.animated-divider {
+  height: 2px;
+  background: #e879a8;
+  animation: dividerExpand 1s ease;
+}
+
+/* 14. Skeleton Loading */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #fff0f5 25%,
+    #fbcfe8 50%,
+    #fff0f5 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+  border-radius: 8px;
+}
+
+/* 15. Smooth Focus */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #e879a8;
+  outline-offset: 3px;
+}
+
+
+/* ===== ADVANCED 3D ANIMATIONS ===== */
+
+/* 3D Card Hover */
+.stat-card,
+.employee-card {
+    transform-style: preserve-3d;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stat-card:hover,
+.employee-card:hover {
+    transform: translateY(-8px) rotateX(3deg) rotateY(-3deg);
+    box-shadow: 0 18px 35px rgba(112, 36, 63, 0.18);
+}
+
+/* Smooth Page Entrance */
+.dashboard,
+.login-container {
+    animation: pageEntrance 0.8s ease both;
+}
+
+@keyframes pageEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Animated Pink Background */
+body {
+    background-size: 200% 200%;
+    animation: backgroundFlow 12s ease infinite;
+}
+
+@keyframes backgroundFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Smooth Icon Hover */
+button svg,
+.nav-link svg {
+    transition: transform 0.35s ease;
+}
+
+button:hover svg,
+.nav-link:hover svg {
+    transform: scale(1.2) rotate(8deg);
+}
+
+/* Animated Table Rows */
+tbody tr {
+    animation: tableRowEnter 0.5s ease both;
+}
+
+@keyframes tableRowEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Premium Button Effect */
+button {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(112, 36, 63, 0.2);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+/* ===== PREMIUM MOTION EFFECTS PACK ===== */
+
+/* 1. Animated Gradient Border */
+.stat-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.stat-card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: conic-gradient(
+        from 0deg,
+        #e879a8,
+        #ffffff,
+        #70243f,
+        #e879a8
+    );
+    animation: borderRotate 5s linear infinite;
+    z-index: -2;
+}
+
+.stat-card::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: #ffffff;
+    border-radius: inherit;
+    z-index: -1;
+}
+
+@keyframes borderRotate {
+    to { transform: rotate(360deg); }
+}
+
+/* 2. Floating Dashboard Elements */
+.dashboard-header,
+.profile-section {
+    animation: floatSoft 4s ease-in-out infinite;
+}
+
+@keyframes floatSoft {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* 3. Sidebar Slide */
+.sidebar {
+    animation: sidebarEnter 0.8s ease both;
+}
+
+@keyframes sidebarEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 4. Navigation Hover */
+.sidebar a,
+.sidebar button {
+    transition: all 0.35s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+    transform: translateX(8px);
+    letter-spacing: 0.4px;
+}
+
+/* 5. Heading Reveal */
+h1, h2 {
+    animation: headingReveal 0.8s ease both;
+}
+
+@keyframes headingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+        filter: blur(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* 6. Button Shine */
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.5),
+        transparent
+    );
+    transform: skewX(-20deg);
+}
+
+button:hover::after {
+    left: 150%;
+    transition: left 0.7s ease;
+}
+
+/* 7. Table Hover */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    transform: scale(1.008);
+    box-shadow: 0 5px 15px rgba(112,36,63,0.10);
+}
+
+/* 8. Profile Image Animation */
+.profile-section img,
+.avatar {
+    transition: transform 0.5s ease;
+}
+
+.profile-section img:hover,
+.avatar:hover {
+    transform: scale(1.12) rotate(5deg);
+}
+
+/* 9. Notification Entrance */
+.notification,
+.toast {
+    animation: notificationEnter 0.6s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes notificationEnter {
+    from {
+        opacity: 0;
+        transform: translateX(40px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* 10. Modal Entrance */
+.modal,
+.modal-content {
+    animation: modalEnter 0.4s ease both;
+}
+
+@keyframes modalEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.85) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* 11. Status Badge Pulse */
+.status-badge {
+    animation: badgePulse 2.5s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(232,121,168,0); }
+    50% { box-shadow: 0 0 0 5px rgba(232,121,168,0.12); }
+}
+
+/* ===== ULTRA PREMIUM ANIMATION PACK ===== */
+
+/* 1. Floating Cards */
+.stat-card {
+    animation: cardFloat 5s ease-in-out infinite;
+}
+
+.stat-card:nth-child(2) { animation-delay: .3s; }
+.stat-card:nth-child(3) { animation-delay: .6s; }
+.stat-card:nth-child(4) { animation-delay: .9s; }
+
+@keyframes cardFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+/* 2. Card Glow */
+.stat-card:hover {
+    box-shadow: 0 15px 40px rgba(232,121,168,.3);
+}
+
+/* 3. Animated Underline */
+h1, h2 {
+    position: relative;
+}
+
+h1::after, h2::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg,#e879a8,#70243f);
+    transition: width .6s ease;
+}
+
+h1:hover::after, h2:hover::after {
+    width: 100%;
+}
+
+/* 4. Input Focus Animation */
+input, select, textarea {
+    transition: all .35s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    transform: scale(1.015);
+    box-shadow: 0 0 0 4px rgba(232,121,168,.15);
+}
+
+/* 5. Search Icon Animation */
+.search-box svg {
+    transition: transform .4s ease;
+}
+
+.search-box:focus-within svg {
+    transform: rotate(90deg) scale(1.2);
+}
+
+/* 6. Avatar Bounce */
+.avatar:hover {
+    animation: avatarBounce .6s ease;
+}
+
+@keyframes avatarBounce {
+    0%,100% { transform: translateY(0); }
+    40% { transform: translateY(-9px); }
+    70% { transform: translateY(-3px); }
+}
+
+/* 7. Badge Shine */
+.status-badge {
+    background-image: linear-gradient(
+        110deg,
+        transparent 30%,
+        rgba(255,255,255,.5) 50%,
+        transparent 70%
+    );
+    background-size: 200% 100%;
+    animation: badgeShine 4s linear infinite;
+}
+
+@keyframes badgeShine {
+    to { background-position: -200% 0; }
+}
+
+/* 8. Employee Row Reveal */
+tbody tr {
+    animation: rowReveal .6s ease both;
+}
+
+tbody tr:nth-child(2) { animation-delay: .08s; }
+tbody tr:nth-child(3) { animation-delay: .16s; }
+tbody tr:nth-child(4) { animation-delay: .24s; }
+tbody tr:nth-child(5) { animation-delay: .32s; }
+
+@keyframes rowReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 9. Button Bounce */
+button:active {
+    transform: scale(.94);
+}
+
+/* 10. Sidebar Icon Rotation */
+.sidebar svg {
+    transition: transform .4s ease;
+}
+
+.sidebar a:hover svg,
+.sidebar button:hover svg {
+    transform: rotate(12deg) scale(1.15);
+}
+
+/* 11. Dashboard Header Entrance */
+.dashboard-header {
+    animation: headerDrop .7s ease both;
+}
+
+@keyframes headerDrop {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 12. Soft Background Movement */
+body {
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(232,121,168,.08), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(112,36,63,.06), transparent 30%);
+    background-size: 150% 150%;
+    animation: softBackground 15s ease infinite;
+}
+
+@keyframes softBackground {
+    0%,100% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+}
+
+/* 13. Modal Blur */
+.modal-overlay {
+    animation: overlayFade .3s ease both;
+    backdrop-filter: blur(5px);
+}
+
+@keyframes overlayFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 14. Smooth Links */
+a {
+    transition: color .3s ease, transform .3s ease;
+}
+
+/* 15. Loading Shimmer Utility */
+.loading-shimmer {
+    background: linear-gradient(
+        90deg,
+        #fff0f5 25%,
+        #ffffff 50%,
+        #fff0f5 75%
+    );
+    background-size: 200% 100%;
+    animation: loadingShimmer 1.5s infinite;
+}
+
+@keyframes loadingShimmer {
+    to { background-position: -200% 0; }
+}
+
+
+/* ===== LUXURY SAAS MOTION PACK ===== */
+
+/* 1. 3D Employee Cards */
+.stat-card {
+    transform-style: preserve-3d;
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.stat-card:hover {
+    transform: perspective(900px) rotateY(5deg) translateY(-10px);
+    box-shadow: 0 20px 45px rgba(112,36,63,.2);
+}
+
+/* 2. Animated Card Border */
+.stat-card {
+    background-size: 200% 200%;
+    animation: cardGradient 6s ease infinite;
+}
+
+@keyframes cardGradient {
+    0%,100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* 3. Icon Floating */
+.stat-card svg {
+    transition: transform .5s ease;
+}
+
+.stat-card:hover svg {
+    transform: translateY(-8px) rotate(-12deg) scale(1.15);
+}
+
+/* 4. Content Reveal */
+.employee-content {
+    animation: contentReveal .7s ease both;
+}
+
+@keyframes contentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        filter: blur(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* 5. Animated Navigation Indicator */
+.sidebar a {
+    position: relative;
+    overflow: hidden;
+}
+
+.sidebar a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: #e879a8;
+    transition: width .4s ease;
+}
+
+.sidebar a:hover::before {
+    width: 100%;
+}
+
+/* 6. Button Ripple-like Effect */
+button {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+button:active {
+    transform: scale(.94);
+}
+
+/* 7. Animated Table Highlight */
+tbody tr {
+    transition: background .3s ease, transform .3s ease;
+}
+
+tbody tr:hover {
+    background: #fff0f5;
+    transform: translateX(5px);
+}
+
+/* 8. Profile Ring */
+.profile-section img,
+.avatar {
+    transition: box-shadow .4s ease, transform .4s ease;
+}
+
+.profile-section img:hover,
+.avatar:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 5px rgba(232,121,168,.25);
+}
+
+/* 9. Notification Pop */
+.notification {
+    animation: notificationPop .5s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes notificationPop {
+    0% { opacity: 0; transform: scale(.8) translateY(-15px); }
+    70% { transform: scale(1.04); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* 10. Modal Entrance */
+.modal-content {
+    animation: modalZoom .45s ease both;
+}
+
+@keyframes modalZoom {
+    from { opacity: 0; transform: scale(.85) translateY(20px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* 11. Animated Search Focus */
+input:focus {
+    outline: none;
+    border-color: #e879a8;
+    box-shadow: 0 0 0 4px rgba(232,121,168,.15);
+}
+
+/* 12. Page Background Glow */
+body {
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(232,121,168,.09), transparent 30%),
+        radial-gradient(circle at 85% 85%, rgba(112,36,63,.06), transparent 30%);
+}
+
+/* 13. Badge Pulse */
+.status-badge {
+    animation: statusGlow 3s ease-in-out infinite;
+}
+
+@keyframes statusGlow {
+    0%,100% { box-shadow: 0 0 0 rgba(232,121,168,0); }
+    50% { box-shadow: 0 0 12px rgba(232,121,168,.25); }
+}
+
+/* 14. Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 15. Image Zoom */
+img {
+    transition: transform .4s ease;
+}
+
+img:hover {
+    transform: scale(1.04);
+}
+
+/* 16. Animated Divider */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e879a8, #70243f, transparent);
+    background-size: 200% 100%;
+    animation: dividerMove 4s linear infinite;
+}
+
+@keyframes dividerMove {
+    to { background-position: 200% 0; }
+}
+
+/* ===== NEXT LEVEL DASHBOARD ANIMATIONS ===== */
+
+/* 1. Staggered Statistics Cards */
+.stats-grid .stat-card {
+    animation: statEntrance 0.8s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.stats-grid .stat-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.stats-grid .stat-card:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.stats-grid .stat-card:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes statEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(.92);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* 2. Number Glow */
+.stat-card h2 {
+    animation: numberGlow 2.5s ease-in-out infinite;
+}
+
+@keyframes numberGlow {
+    0%, 100% {
+        text-shadow: 0 0 0 transparent;
+    }
+    50% {
+        text-shadow: 0 0 15px rgba(232,121,168,.45);
+    }
+}
+
+/* 3. Icon Rotation */
+.stat-icon {
+    transition: transform .5s ease;
+}
+
+.stat-card:hover .stat-icon {
+    transform: rotateY(180deg) scale(1.15);
+}
+
+/* 4. Employee Avatar Bounce */
+.employee-avatar {
+    transition: transform .4s ease;
+}
+
+.employee-avatar:hover {
+    transform: scale(1.15) rotate(-8deg);
+}
+
+/* 5. Table Row Entrance */
+.employee-table tbody tr {
+    animation: employeeSlide .55s ease both;
+}
+
+.employee-table tbody tr:nth-child(1) {
+    animation-delay: .05s;
+}
+
+.employee-table tbody tr:nth-child(2) {
+    animation-delay: .12s;
+}
+
+.employee-table tbody tr:nth-child(3) {
+    animation-delay: .19s;
+}
+
+.employee-table tbody tr:nth-child(4) {
+    animation-delay: .26s;
+}
+
+.employee-table tbody tr:nth-child(5) {
+    animation-delay: .33s;
+}
+
+@keyframes employeeSlide {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 6. Search Focus Glow */
+.search-box:focus {
+    box-shadow: 0 0 0 5px rgba(232,121,168,.13),
+                0 5px 20px rgba(112,36,63,.08);
+    transform: scale(1.01);
+}
+
+/* 7. Pagination Hover */
+.pagination button {
+    transition: all .3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+    transform: translateY(-4px) scale(1.06);
+    box-shadow: 0 8px 18px rgba(112,36,63,.18);
+}
+
+/* 8. Modal Spring Animation */
+.modal {
+    animation: modalSpring .65s cubic-bezier(.18,.89,.32,1.28) both;
+}
+
+@keyframes modalSpring {
+    from {
+        opacity: 0;
+        transform: scale(.75) translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* 9. Sidebar Active Glow */
+.menu-item.active {
+    animation: activeGlow 3s ease-in-out infinite;
+}
+
+@keyframes activeGlow {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(232,121,168,0);
+    }
+    50% {
+        box-shadow: 0 0 15px rgba(232,121,168,.2);
+    }
+}
+
+/* 10. Dashboard Section Reveal */
+.employee-section {
+    animation: sectionReveal .9s ease both;
+}
+
+@keyframes sectionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 11. Profile Avatar Pulse */
+.sidebar .avatar {
+    animation: avatarPulse 3s ease-in-out infinite;
+}
+
+@keyframes avatarPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(232,121,168,.2);
+    }
+    50% {
+        box-shadow: 0 0 0 7px rgba(232,121,168,0);
+    }
+}
+
+/* 12. Smooth Filter Animation */
+.sorting-wrapper select {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.sorting-wrapper select:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(112,36,63,.12);
+}
+
+/* ===== PREMIUM MICRO INTERACTION PACK ===== */
+
+/* 1. Brand Logo Animation */
+.brand-icon {
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.brand-icon:hover {
+    transform: rotate(360deg) scale(1.12);
+    box-shadow: 0 0 22px rgba(232,121,168,.5);
+}
+
+/* 2. Topbar Entrance */
+.topbar {
+    animation: topbarReveal .8s ease both;
+}
+
+@keyframes topbarReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 3. Admin Badge */
+.admin-badge {
+    animation: adminBadgeGlow 3s ease-in-out infinite;
+}
+
+@keyframes adminBadgeGlow {
+    0%,100% {
+        box-shadow: 0 0 0 rgba(232,121,168,0);
+    }
+    50% {
+        box-shadow: 0 0 14px rgba(232,121,168,.3);
+    }
+}
+
+/* 4. Employee Name Hover */
+.employee-name strong {
+    transition: color .3s ease, letter-spacing .3s ease;
+}
+
+.employee-name:hover strong {
+    color: #e879a8;
+    letter-spacing: .4px;
+}
+
+/* 5. Action Button Hover */
+.action-buttons button {
+    transition: all .3s cubic-bezier(.2,.8,.2,1);
+}
+
+.action-buttons button:hover {
+    transform: translateY(-4px) scale(1.06);
+}
+
+/* 6. Add Employee Button */
+.save-btn {
+    position: relative;
+    overflow: hidden;
+    transition: all .4s ease;
+}
+
+.save-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(112,36,63,.2);
+}
+
+/* 7. Logout Button */
+.logout-button {
+    transition: all .35s ease;
+}
+
+.logout-button:hover {
+    transform: translateX(5px);
+    letter-spacing: .5px;
+}
+
+/* 8. Search Box Entrance */
+.search-wrapper {
+    animation: searchReveal .8s ease both;
+}
+
+@keyframes searchReveal {
+    from {
+        opacity: 0;
+        transform: scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* 9. Filter Controls */
+.sorting-wrapper select:hover {
+    border-color: #e879a8;
+    transform: translateY(-2px);
+}
+
+/* 10. Employee Table Heading */
+.employee-table th {
+    transition: background .3s ease;
+}
+
+.employee-table th:hover {
+    background: #fce4ee;
+}
+
+/* 11. Empty Message Animation */
+.empty-message {
+    animation: emptyReveal .8s ease both;
+}
+
+@keyframes emptyReveal {
+    from {
+        opacity: 0;
+        transform: scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* 12. Modal Input Animation */
+.modal input,
+.modal select {
+    transition: all .35s ease;
+}
+
+.modal input:focus,
+.modal select:focus {
+    transform: translateX(4px);
+    box-shadow: 0 0 0 4px rgba(232,121,168,.12);
+}
+
+/* 13. Close Button Rotation */
+.close-btn {
+    transition: transform .4s ease;
+}
+
+.close-btn:hover {
+    transform: rotate(90deg) scale(1.15);
+}
+
+/* 14. Pagination Number */
+.pagination span {
+    transition: transform .3s ease;
+}
+
+.pagination span:hover {
+    transform: scale(1.08);
+}
+
+/* 15. Dashboard Background Decoration */
+.dashboard {
+    position: relative;
+    isolation: isolate;
+}
+
+.dashboard::before {
+    content: "";
+    position: fixed;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(232,121,168,.07);
+    filter: blur(50px);
+    top: 15%;
+    right: 5%;
+    z-index: -1;
+    pointer-events: none;
+    animation: decorationFloat 8s ease-in-out infinite;
+}
+
+.dashboard::after {
+    content: "";
+    position: fixed;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: rgba(112,36,63,.05);
+    filter: blur(45px);
+    bottom: 10%;
+    left: 35%;
+    z-index: -1;
+    pointer-events: none;
+    animation: decorationFloat 10s ease-in-out infinite reverse;
+}
+
+@keyframes decorationFloat {
+    0%,100% {
+        transform: translate(0,0);
+    }
+    50% {
+        transform: translate(-25px,25px);
+    }
+}
+
+/* =================================
+   ANIMATED EMPLOYEE PROGRESS RING
+================================= */
+
+.activity-progress-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 30px;
+  margin: 25px 0;
+  background: linear-gradient(135deg, #ffffff, #fff0f5);
+  border: 1px solid rgba(232, 121, 168, 0.25);
+  border-radius: 22px;
+  box-shadow: 0 10px 35px rgba(112, 36, 63, 0.08);
+  animation: progressCardEnter 0.9s ease both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.activity-progress-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(112, 36, 63, 0.15);
+}
+
+.progress-info h2 {
+  color: #70243f;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.progress-info p {
+  color: #947080;
+  font-size: 14px;
+}
+
+.progress-ring-wrapper {
+  position: relative;
+  width: 155px;
+  height: 155px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: ringFloat 4s ease-in-out infinite;
+}
+
+.progress-ring {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.progress-ring-bg,
+.progress-ring-fill {
+  fill: none;
+  stroke-width: 11;
+}
+
+.progress-ring-bg {
+  stroke: #f4dce6;
+}
+
+.progress-ring-fill {
+  stroke: #e879a8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1.5s cubic-bezier(.22, 1, .36, 1);
+  filter: drop-shadow(0 0 7px rgba(232, 121, 168, 0.5));
+  animation: ringGlow 2.5s ease-in-out infinite alternate;
+}
+
+.progress-ring-text {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.progress-ring-text strong {
+  color: #70243f;
+  font-size: 29px;
+  animation: percentagePop 1s ease both;
+}
+
+.progress-ring-text span {
+  color: #947080;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.progress-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #70243f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.progress-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 8px;
+  animation: dotPulse 1.8s infinite;
+}
+
+.active-dot {
+  background: #e879a8;
+}
+
+.inactive-dot {
+  background: #a88b9b;
+}
+
+@keyframes progressCardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ringFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes ringGlow {
+  from {
+    filter: drop-shadow(0 0 3px rgba(232, 121, 168, 0.3));
+  }
+  to {
+    filter: drop-shadow(0 0 11px rgba(232, 121, 168, 0.8));
+  }
+}
+
+@keyframes percentagePop {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes dotPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.35);
+  }
+}
+
+@media (max-width: 600px) {
+  .activity-progress-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .progress-details {
+    align-items: center;
+  }
+}
+/* ==================================
+   PREMIUM FLOATING BACKGROUND EFFECTS
+================================== */
+
+.main-content {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.main-content::before,
+.main-content::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  filter: blur(75px);
+  opacity: 0.16;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.main-content::before {
+  background: #e879a8;
+  top: 5%;
+  right: -100px;
+  animation: pinkOrbFloat 9s ease-in-out infinite alternate;
+}
+
+.main-content::after {
+  background: #70243f;
+  bottom: 5%;
+  left: -120px;
+  animation: burgundyOrbFloat 11s ease-in-out infinite alternate;
+}
+
+@keyframes pinkOrbFloat {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+  }
+  50% {
+    transform: translate(-80px, 60px) scale(1.2);
+  }
+  100% {
+    transform: translate(-30px, 130px) scale(1);
+  }
+}
+
+@keyframes burgundyOrbFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(70px, -60px) scale(1.25);
+  }
+  100% {
+    transform: translate(110px, -120px) scale(0.85);
+  }
+}
+
+/* Animated gradient headings */
+
+.main-content h1,
+.main-content h2 {
+  background: linear-gradient(
+    90deg,
+    #70243f,
+    #e879a8,
+    #a33b68,
+    #70243f
+  );
+  background-size: 250% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: headingGradient 6s linear infinite;
+}
+
+@keyframes headingGradient {
+  to {
+    background-position: 250% center;
+  }
+}
+
+/* Smooth dashboard entrance */
+
+.main-content > * {
+  animation: dashboardReveal 0.8s ease both;
+}
+
+@keyframes dashboardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   ADVANCED EMPLOYEE TABLE ANIMATIONS
+===================================== */
+
+/* Table entrance */
+
+.employee-table {
+  animation: tableReveal 1s ease both;
+}
+
+@keyframes tableReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Employee row stagger animation */
+
+.employee-table tbody tr {
+  animation: employeeRowReveal 0.7s ease both;
+  transition: background 0.4s ease, transform 0.4s ease;
+}
+
+.employee-table tbody tr:nth-child(1) { animation-delay: 0.05s; }
+.employee-table tbody tr:nth-child(2) { animation-delay: 0.10s; }
+.employee-table tbody tr:nth-child(3) { animation-delay: 0.15s; }
+.employee-table tbody tr:nth-child(4) { animation-delay: 0.20s; }
+.employee-table tbody tr:nth-child(5) { animation-delay: 0.25s; }
+.employee-table tbody tr:nth-child(6) { animation-delay: 0.30s; }
+.employee-table tbody tr:nth-child(7) { animation-delay: 0.35s; }
+.employee-table tbody tr:nth-child(8) { animation-delay: 0.40s; }
+
+@keyframes employeeRowReveal {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Employee row hover */
+
+.employee-table tbody tr:hover {
+  background: #fff0f5;
+  transform: scale(1.008);
+}
+
+/* Avatar animation */
+
+.employee-avatar {
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.employee-avatar:hover {
+  transform: rotate(12deg) scale(1.18);
+  box-shadow: 0 0 0 5px rgba(232, 121, 168, 0.18);
+}
+
+/* Status badge animation */
+
+.status-badge {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.status-badge:hover {
+  transform: scale(1.12);
+  box-shadow: 0 4px 12px rgba(112, 36, 63, 0.15);
+}
+
+/* Action button animation */
+
+.employee-table button {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.employee-table button:hover {
+  transform: translateY(-4px) rotate(-2deg);
+  box-shadow: 0 7px 15px rgba(112, 36, 63, 0.16);
+}
+
+.employee-table button:active {
+  transform: scale(0.92);
+}
+
+/* Table heading underline */
+
+.employee-table thead th {
+  position: relative;
+}
+
+.employee-table thead th::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #e879a8;
+  transition: width 0.4s ease, left 0.4s ease;
+}
+
+.employee-table thead th:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* =================================
+   LUXURY NEON GLOW ANIMATIONS
+================================= */
+
+/* Animated glowing border */
+
+.stat-card,
+.activity-progress-card {
+  position: relative;
+  isolation: isolate;
+  transition: box-shadow 0.4s ease;
+}
+
+.stat-card:hover,
+.activity-progress-card:hover {
+  box-shadow:
+    0 0 8px rgba(232, 121, 168, 0.25),
+    0 0 20px rgba(232, 121, 168, 0.15),
+    0 12px 30px rgba(112, 36, 63, 0.10);
+}
+
+/* Animated button glow */
+
+button {
+  position: relative;
+  overflow: hidden;
+}
+
+button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+button:hover::after {
+  left: 150%;
+}
+
+/* Animated section underline */
+
+.progress-info h2 {
+  position: relative;
+  display: inline-block;
+}
+
+.progress-info h2::after {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  left: 0;
+  width: 35%;
+  height: 3px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #e879a8, #70243f);
+  animation: underlineExpand 1.2s ease forwards;
+}
+
+@keyframes underlineExpand {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 100%;
+    opacity: 1;
+  }
+}
+
+/* Animated profile glow */
+
+.avatar {
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+
+.avatar:hover {
+  box-shadow:
+    0 0 0 4px #fff0f5,
+    0 0 0 7px rgba(232, 121, 168, 0.5);
+  transform: scale(1.08);
+}
+
+/* Smooth navigation hover */
+
+.menu-item {
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    padding-left 0.35s ease;
+}
+
+.menu-item:hover {
+  padding-left: 24px;
+  background: linear-gradient(
+    90deg,
+    #fff0f5,
+    rgba(232, 121, 168, 0.08)
+  );
+}
+
+/* =====================================
+   PREMIUM MOTION EFFECTS PACK
+===================================== */
+
+/* Sidebar menu icon movement */
+
+.menu-item:hover svg,
+.menu-item:hover i {
+  animation: menuIconBounce 0.6s ease;
+}
+
+@keyframes menuIconBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+  35% {
+    transform: translateY(-5px) rotate(-8deg);
+  }
+  70% {
+    transform: translateY(2px) rotate(8deg);
+  }
+}
+
+/* Logo breathing animation */
+
+.brand-icon {
+  animation: logoBreathing 3s ease-in-out infinite;
+}
+
+@keyframes logoBreathing {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(232, 121, 168, 0);
+  }
+  50% {
+    box-shadow: 0 0 22px rgba(232, 121, 168, 0.45);
+  }
+}
+
+/* Search input animated focus */
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #e879a8;
+  box-shadow:
+    0 0 0 4px rgba(232, 121, 168, 0.12),
+    0 5px 18px rgba(112, 36, 63, 0.08);
+}
+
+/* Profile floating animation */
+
+.profile {
+  animation: profileFloat 4s ease-in-out infinite;
+}
+
+@keyframes profileFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Table status shine */
+
+.status-badge {
+  position: relative;
+  overflow: hidden;
+}
+
+.status-badge::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.7),
+    transparent
+  );
+  animation: badgeShine 3s ease-in-out infinite;
+}
+
+@keyframes badgeShine {
+  0%, 65% {
+    left: -100%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Modal entrance */
+
+.modal {
+  animation: modalSpring 0.65s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+
+@keyframes modalSpring {
+  from {
+    opacity: 0;
+    transform: scale(0.75) translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Pagination hover */
+
+.pagination button {
+  transition: all 0.35s ease;
+}
+
+.pagination button:hover {
+  transform: translateY(-4px);
+  border-radius: 50%;
+  box-shadow: 0 6px 15px rgba(232, 121, 168, 0.25);
+}
+
+/* Topbar entrance */
+
+.topbar {
+  animation: topbarReveal 0.8s ease both;
+}
+
+@keyframes topbarReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   AURORA GLASS ANIMATION PACK
+===================================== */
+
+/* Glass effect for dashboard cards */
+
+.stat-card,
+.activity-progress-card,
+.employee-section {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: background 0.5s ease, border-color 0.5s ease;
+}
+
+/* Aurora animated background */
+
+.main-content {
+  background-image:
+    radial-gradient(
+      circle at 10% 15%,
+      rgba(232, 121, 168, 0.10),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(112, 36, 63, 0.08),
+      transparent 30%
+    );
+  background-size: 150% 150%;
+  animation: auroraBackground 12s ease-in-out infinite alternate;
+}
+
+@keyframes auroraBackground {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}
+
+/* Animated glass border */
+
+.stat-card,
+.activity-progress-card {
+  border: 1px solid rgba(232, 121, 168, 0.22);
+}
+
+.stat-card:hover,
+.activity-progress-card:hover {
+  border-color: rgba(232, 121, 168, 0.75);
+  background: rgba(255, 240, 245, 0.75);
+}
+
+/* Animated search glow */
+
+.search-box:focus-within {
+  box-shadow:
+    0 0 0 4px rgba(232, 121, 168, 0.12),
+    0 0 22px rgba(232, 121, 168, 0.18);
+  transition: box-shadow 0.4s ease;
+}
+
+/* Employee avatar floating */
+
+.employee-avatar {
+  animation: avatarFloating 4s ease-in-out infinite;
+}
+
+@keyframes avatarFloating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+/* Animated table header */
+
+.employee-table thead {
+  background: linear-gradient(
+    90deg,
+    #fff0f5,
+    #ffffff,
+    #ffe3ee,
+    #fff0f5
+  );
+  background-size: 300% 100%;
+  animation: tableHeaderFlow 8s linear infinite;
+}
+
+@keyframes tableHeaderFlow {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 300% 50%;
+  }
+}
+
+/* Modal background animation */
+
+.modal-overlay {
+  animation: overlayFade 0.4s ease both;
+}
+
+@keyframes overlayFade {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(7px);
+  }
+}
+
+/* Button soft breathing */
+
+.add-employee-button {
+  animation: addButtonBreath 3s ease-in-out infinite;
+}
+
+@keyframes addButtonBreath {
+  0%, 100% {
+    box-shadow: 0 4px 12px rgba(232, 121, 168, 0.15);
+  }
+  50% {
+    box-shadow: 0 7px 24px rgba(232, 121, 168, 0.35);
+  }
+}
+
+
+/* =====================================
+   LUXURY LOADING & NOTIFICATION EFFECTS
+===================================== */
+
+/* Loading spinner */
+
+.loading-spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #f7dce8;
+  border-top-color: #e879a8;
+  border-right-color: #70243f;
+  border-radius: 50%;
+  animation: luxurySpin 0.9s linear infinite;
+}
+
+@keyframes luxurySpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Loading text */
+
+.loading-text {
+  animation: loadingPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes loadingPulse {
+  0%, 100% {
+    opacity: 0.5;
+    letter-spacing: 0;
+  }
+  50% {
+    opacity: 1;
+    letter-spacing: 2px;
+  }
+}
+
+/* Notification entrance */
+
+.notification,
+.toast,
+.alert {
+  animation: notificationEntrance 0.65s cubic-bezier(.2, 1.2, .4, 1) both;
+}
+
+@keyframes notificationEntrance {
+  from {
+    opacity: 0;
+    transform: translateX(45px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+/* Notification glow */
+
+.notification,
+.toast {
+  transition: box-shadow 0.4s ease;
+}
+
+.notification:hover,
+.toast:hover {
+  box-shadow: 0 10px 30px rgba(112, 36, 63, 0.16);
+}
+
+/* Empty state floating */
+
+.empty-state {
+  animation: emptyStateFloat 3.5s ease-in-out infinite;
+}
+
+@keyframes emptyStateFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* Form field entrance */
+
+.modal input,
+.modal select,
+.modal textarea {
+  animation: formFieldReveal 0.6s ease both;
+}
+
+.modal input:nth-of-type(1) { animation-delay: 0.05s; }
+.modal input:nth-of-type(2) { animation-delay: 0.10s; }
+.modal input:nth-of-type(3) { animation-delay: 0.15s; }
+.modal select { animation-delay: 0.20s; }
+
+@keyframes formFieldReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Logout button animation */
+
+.logout-button {
+  transition: all 0.35s ease;
+}
+
+.logout-button:hover {
+  transform: translateX(6px);
+  letter-spacing: 0.5px;
+}
+
+/* Smooth page scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* =====================================
+   CINEMATIC LOGIN & REGISTER ANIMATIONS
+===================================== */
+
+/* Login page entrance */
+
+.login-container,
+.login-page,
+.auth-container {
+  animation: authPageEnter 1s cubic-bezier(.2, .8, .2, 1) both;
+}
+
+@keyframes authPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Login card floating */
+
+.login-card,
+.register-card,
+.auth-card {
+  animation: authCardFloat 5s ease-in-out infinite;
+  transition: box-shadow 0.5s ease;
+}
+
+.login-card:hover,
+.register-card:hover,
+.auth-card:hover {
+  box-shadow: 0 20px 55px rgba(112, 36, 63, 0.18);
+}
+
+@keyframes authCardFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Form heading animation */
+
+.login-card h1,
+.register-card h1,
+.auth-card h1 {
+  animation: authHeadingReveal 0.9s ease both;
+}
+
+@keyframes authHeadingReveal {
+  from {
+    opacity: 0;
+    letter-spacing: 8px;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: normal;
+  }
+}
+
+/* Input entrance */
+
+.login-card input,
+.register-card input,
+.auth-card input {
+  animation: authInputEnter 0.7s ease both;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.login-card input:nth-of-type(1),
+.register-card input:nth-of-type(1) {
+  animation-delay: 0.1s;
+}
+
+.login-card input:nth-of-type(2),
+.register-card input:nth-of-type(2) {
+  animation-delay: 0.2s;
+}
+
+@keyframes authInputEnter {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Input focus glow */
+
+.login-card input:focus,
+.register-card input:focus,
+.auth-card input:focus {
+  border-color: #e879a8;
+  box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.15);
+}
+
+/* Auth button animation */
+
+.login-card button,
+.register-card button,
+.auth-card button {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card button:hover,
+.register-card button:hover,
+.auth-card button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(112, 36, 63, 0.22);
+}
+
+.login-card button:active,
+.register-card button:active,
+.auth-card button:active {
+  transform: scale(0.96);
+}
+
+/* Auth links */
+
+.login-card a,
+.register-card a,
+.auth-card a {
+  transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+.login-card a:hover,
+.register-card a:hover,
+.auth-card a:hover {
+  color: #e879a8;
+  letter-spacing: 0.4px;
+}
+
+/* PREMIUM STAT CARD ANIMATIONS */
+
+/* 1. Number Glow */
+.stat-card h2 {
+    transition: color .4s ease, text-shadow .4s ease;
+}
+
+.stat-card:hover h2 {
+    color: #e879a8;
+    text-shadow: 0 0 15px rgba(232,121,168,.4);
+}
+
+/* 2. Icon Glow */
+.stat-card svg {
+    transition: filter .4s ease;
+}
+
+.stat-card:hover svg {
+    filter: drop-shadow(0 0 10px rgba(232,121,168,.7));
+}
+
+/* 3. Card Border Animation */
+.stat-card {
+    border: 1px solid transparent;
+    transition: border-color .4s ease, box-shadow .4s ease;
+}
+
+.stat-card:hover {
+    border-color: #e879a8;
+}
+
+/* 4. Card Content Fade */
+.stat-card p {
+    transition: opacity .4s ease;
+}
+
+.stat-card:hover p {
+    opacity: .75;
+}
+
+/* 5. Smooth Card Hover */
+.stat-card {
+    transition:
+        box-shadow .4s ease,
+        border-color .4s ease;
+}
+
+/* 6. Number Pulse */
+@keyframes numberGlow {
+    0%, 100% {
+        text-shadow: 0 0 0 transparent;
+    }
+    50% {
+        text-shadow: 0 0 12px rgba(232,121,168,.5);
+    }
+}
+
+.stat-card:hover h2 {
+    animation: numberGlow 1.2s ease-in-out infinite;
+}
+/* =================================
+   ULTRA PREMIUM ANIMATION PACK
+================================= */
+
+/* 1. Card Soft Floating */
+@keyframes softFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* 2. Card Entrance */
+@keyframes cardReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stats-grid .stat-card {
+    animation: cardReveal .8s ease both;
+}
+
+.stats-grid .stat-card:nth-child(1) {
+    animation-delay: .1s;
+}
+
+.stats-grid .stat-card:nth-child(2) {
+    animation-delay: .2s;
+}
+
+.stats-grid .stat-card:nth-child(3) {
+    animation-delay: .3s;
+}
+
+/* 3. Card Top Shine */
+.stat-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,.5),
+        transparent
+    );
+    transition: left .8s ease;
+    pointer-events: none;
+}
+
+.stat-card:hover::before {
+    left: 150%;
+}
+
+/* 4. Heading Reveal */
+@keyframes headingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1, h2 {
+    animation: headingReveal .7s ease both;
+}
+
+/* 5. Button Shine */
+button {
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow .3s ease, background .3s ease;
+}
+
+button:hover {
+    box-shadow: 0 7px 22px rgba(232,121,168,.25);
+}
+
+/* 6. Button Click Effect */
+button:active {
+    transform: scale(.96);
+}
+
+/* 7. Table Row Reveal */
+@keyframes rowReveal {
+    from {
+        opacity: 0;
+        transform: translateX(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.employee-table tbody tr {
+    animation: rowReveal .5s ease both;
+}
+
+/* 8. Table Hover Glow */
+.employee-table tbody tr:hover {
+    background: rgba(232,121,168,.09);
+    transition: background .3s ease;
+}
+
+/* 9. Avatar Pulse */
+@keyframes avatarPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(232,121,168,.25);
+    }
+    50% {
+        box-shadow: 0 0 0 7px rgba(232,121,168,0);
+    }
+}
+
+.employee-avatar:hover {
+    animation: avatarPulse 1.2s ease infinite;
+}
+
+/* 10. Input Focus Animation */
+input, select {
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+input:focus, select:focus {
+    border-color: #e879a8;
+    box-shadow: 0 0 0 4px rgba(232,121,168,.12);
+    outline: none;
+}
+
+/* 11. Search Focus */
+input[type="search"]:focus {
+    box-shadow: 0 0 0 5px rgba(232,121,168,.10);
+}
+
+/* 12. Badge Animation */
+.status-badge {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.status-badge:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(232,121,168,.2);
+}
+
+/* 13. Modal Entrance */
+@keyframes modalReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.modal-content {
+    animation: modalReveal .4s ease both;
+}
+
+/* 14. Smooth Page Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =====================================
+   LUXURY DASHBOARD ANIMATION PACK
+===================================== */
+
+/* 1. Sidebar Link Hover */
+.sidebar a,
+.sidebar button {
+    transition: padding-left .35s ease,
+                color .35s ease,
+                background .35s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+    padding-left: 22px;
+    color: #e879a8;
+}
+
+/* 2. Sidebar Icon Animation */
+.sidebar svg {
+    transition: transform .35s ease;
+}
+
+.sidebar a:hover svg,
+.sidebar button:hover svg {
+    transform: rotate(8deg) scale(1.15);
+}
+
+/* 3. Topbar Entrance */
+@keyframes topbarReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.topbar {
+    animation: topbarReveal .7s ease both;
+}
+
+/* 4. Search Icon Animation */
+.search-box svg {
+    transition: transform .4s ease;
+}
+
+.search-box:focus-within svg {
+    transform: rotate(15deg) scale(1.15);
+}
+
+/* 5. Employee Name Hover */
+.employee-name {
+    transition: color .3s ease,
+                letter-spacing .3s ease;
+}
+
+.employee-name:hover {
+    color: #e879a8;
+    letter-spacing: .4px;
+}
+
+/* 6. Action Button Hover */
+.action-btn {
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.action-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(232,121,168,.2);
+}
+
+/* 7. Notification Entrance */
+@keyframes notificationReveal {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.notification {
+    animation: notificationReveal .5s ease both;
+}
+
+/* 8. Profile Image Hover */
+.profile-avatar {
+    transition: transform .4s ease,
+                box-shadow .4s ease;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 5px rgba(232,121,168,.2);
+}
+
+/* 9. Filter Hover */
+.filter-button {
+    transition: background .3s ease,
+                color .3s ease,
+                transform .3s ease;
+}
+
+.filter-button:hover {
+    transform: translateY(-2px);
+    background: #fff0f5;
+    color: #70243f;
+}
+
+/* 10. Table Heading Shine */
+.employee-table th {
+    transition: color .3s ease;
+}
+
+.employee-table th:hover {
+    color: #e879a8;
+}
+
+/* 11. Empty State Reveal */
+@keyframes emptyReveal {
+    from {
+        opacity: 0;
+        transform: scale(.94);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.empty-state {
+    animation: emptyReveal .7s ease both;
+}
+
+/* 12. Pagination Hover */
+.pagination button {
+    transition: transform .25s ease,
+                background .25s ease;
+}
+
+.pagination button:hover {
+    transform: translateY(-3px);
+    background: #fff0f5;
+}
+
+/* 13. Close Button Rotation */
+.close-btn {
+    transition: transform .35s ease,
+                color .35s ease;
+}
+
+.close-btn:hover {
+    transform: rotate(90deg);
+    color: #e879a8;
+}
+
+/* 14. Dashboard Section Reveal */
+@keyframes sectionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dashboard-section {
+    animation: sectionReveal .8s ease both;
+}
+
+/* 15. Smooth Focus */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #e879a8;
+    outline-offset: 4px;
+}
+/* =====================================
+   ADVANCED MOTION EFFECTS
+===================================== */
+
+/* 1. Animated Background Glow */
+@keyframes backgroundGlow {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.main-content {
+    background-size: 200% 200%;
+    animation: backgroundGlow 12s ease infinite;
+}
+
+/* 2. Floating Decoration */
+@keyframes decorationFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.dashboard-decoration {
+    animation: decorationFloat 5s ease-in-out infinite;
+}
+
+/* 3. Glass Card Glow */
+@keyframes glassGlow {
+    0%, 100% {
+        box-shadow: 0 5px 20px rgba(232,121,168,.08);
+    }
+    50% {
+        box-shadow: 0 8px 30px rgba(232,121,168,.2);
+    }
+}
+
+.activity-progress-card {
+    animation: glassGlow 4s ease-in-out infinite;
+}
+
+/* 4. Loading Spinner */
+@keyframes premiumSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-spinner {
+    animation: premiumSpin 1s linear infinite;
+}
+
+/* 5. Loading Dots */
+@keyframes loadingBounce {
+    0%, 80%, 100% {
+        transform: translateY(0);
+        opacity: .5;
+    }
+    40% {
+        transform: translateY(-8px);
+        opacity: 1;
+    }
+}
+
+.loading-dots span {
+    display: inline-block;
+    animation: loadingBounce .9s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(2) {
+    animation-delay: .15s;
+}
+
+.loading-dots span:nth-child(3) {
+    animation-delay: .3s;
+}
+
+/* 6. Notification Pulse */
+@keyframes notificationPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(232,121,168,.2);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(232,121,168,0);
+    }
+}
+
+.notification-icon {
+    animation: notificationPulse 2s ease infinite;
+}
+
+/* 7. Input Border Animation */
+@keyframes inputGlow {
+    0%, 100% {
+        box-shadow: 0 0 0 2px rgba(232,121,168,.05);
+    }
+    50% {
+        box-shadow: 0 0 0 4px rgba(232,121,168,.15);
+    }
+}
+
+input:focus {
+    animation: inputGlow 1.5s ease-in-out infinite;
+}
+
+/* 8. Badge Shine */
+@keyframes badgeShine {
+    0% {
+        background-position: -100% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.status-badge {
+    background-size: 200% 100%;
+    transition: box-shadow .3s ease;
+}
+
+.status-badge:hover {
+    box-shadow: 0 0 12px rgba(232,121,168,.3);
+}
+
+/* 9. Progress Ring Glow */
+.progress-ring-fill {
+    transition: stroke-dashoffset 1.5s ease;
+    filter: drop-shadow(0 0 5px rgba(232,121,168,.45));
+}
+
+/* 10. Avatar Soft Float */
+.employee-avatar {
+    transition: transform .35s ease;
+}
+
+.employee-avatar:hover {
+    transform: translateY(-5px) scale(1.06);
+}
+
+/* 11. Table Row Highlight */
+.employee-table tbody tr {
+    transition: background .35s ease;
+}
+
+.employee-table tbody tr:hover {
+    background: rgba(232,121,168,.07);
+}
+
+/* 12. Modal Backdrop */
+.modal-overlay {
+    animation: backdropFade .35s ease both;
+}
+
+@keyframes backdropFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 13. Logo Glow */
+.logo {
+    transition: text-shadow .4s ease;
+}
+
+.logo:hover {
+    text-shadow: 0 0 15px rgba(232,121,168,.5);
+}
+
+/* 14. Smooth Links */
+a {
+    transition: color .3s ease;
+}
+
+a:hover {
+    color: #e879a8;
+}
+
+/* =====================================
+   PREMIUM 2D ANIMATION PACK - 01
+   ===================================== */
+
+/* 1. Dashboard entrance */
+.dashboard {
+  animation: dashboardReveal 0.8s ease both;
+}
+
+@keyframes dashboardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 2. Statistics cards entrance */
+.stat-card {
+  animation: statCardReveal 0.8s ease both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stat-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.stat-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.stat-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes statCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 3. Card hover */
+.stat-card:hover {
+  transform: translateY(-9px) scale(1.02);
+  box-shadow: 0 18px 35px rgba(112, 36, 63, 0.16);
+}
+
+/* 4. Employee table reveal */
+.employee-table {
+  animation: tableReveal 0.9s ease both;
+}
+
+@keyframes tableReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 5. Employee rows */
+.employee-table tbody tr {
+  animation: rowReveal 0.6s ease both;
+  transition: background 0.3s ease;
+}
+
+@keyframes rowReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 6. Table row hover */
+.employee-table tbody tr:hover {
+  background: #fff0f5;
+}
+
+/* 7. Employee avatar */
+.employee-avatar {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.employee-avatar:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 18px rgba(232, 121, 168, 0.5);
+}
+
+/* 8. Button animation */
+button {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+/* 9. Search box focus */
+.search-box,
+.search-wrapper {
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.search-box:focus-within,
+.search-wrapper:focus-within {
+  box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.15);
+}
+
+/* 10. Status badge */
+.status-badge {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.status-badge:hover {
+  transform: scale(1.08);
+  box-shadow: 0 5px 12px rgba(112, 36, 63, 0.12);
+}
+
+/* 11. Sidebar menu */
+.sidebar a,
+.sidebar button {
+  transition:
+    padding-left 0.3s ease,
+    background 0.3s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+  padding-left: 24px;
+}
+
+/* 12. Modal entrance */
+.modal {
+  animation: modalReveal 0.45s ease both;
+}
+
+@keyframes modalReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 13. Modal background */
+.modal-overlay {
+  animation: overlayReveal 0.35s ease both;
+}
+
+@keyframes overlayReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 14. Heading reveal */
+.dashboard h1,
+.dashboard h2 {
+  animation: headingReveal 0.8s ease both;
+}
+
+@keyframes headingReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 15. Profile avatar */
+.avatar {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 5px rgba(232, 121, 168, 0.2);
+}
+
+/* 16. Pagination */
+.pagination button {
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.pagination button:hover {
+  transform: translateY(-4px);
+}
+
+/* 17. Add button glow */
+.save-btn:hover {
+  box-shadow: 0 8px 22px rgba(232, 121, 168, 0.35);
+}
+
+/* 18. Logout button */
+.logout-button:hover {
+  box-shadow: 0 7px 18px rgba(112, 36, 63, 0.18);
+}
+
+/* 19. Smooth page scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 20. Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* =========================================
+   ADVANCED PREMIUM ANIMATION PACK - 02
+   ROSE PINK THEME | 2D ONLY
+========================================= */
+
+/* 1. Floating dashboard icons */
+.stat-card svg {
+  animation: iconFloat02 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat02 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* 2. Animated card border */
+.stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #e879a8, #70243f);
+  transition: left 0.6s ease;
+}
+
+.stat-card:hover::before {
+  left: 0;
+}
+
+/* 3. Card shine effect */
+.stat-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.35),
+    transparent
+  );
+  transition: left 0.8s ease;
+  pointer-events: none;
+}
+
+.stat-card:hover::after {
+  left: 130%;
+}
+
+/* 4. Animated sidebar indicator */
+.sidebar a,
+.sidebar button {
+  position: relative;
+}
+
+.sidebar a::after,
+.sidebar button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #e879a8;
+  transition: width 0.35s ease;
+}
+
+.sidebar a:hover::after,
+.sidebar button:hover::after {
+  width: 100%;
+}
+
+/* 5. Search icon movement */
+.search-wrapper svg,
+.search-box svg {
+  transition: transform 0.35s ease;
+}
+
+.search-wrapper:focus-within svg,
+.search-box:focus-within svg {
+  transform: scale(1.15);
+}
+
+/* 6. Animated table heading */
+.employee-table thead th {
+  background-size: 200% 100%;
+  transition: background-position 0.5s ease;
+}
+
+.employee-table thead th:hover {
+  background-position: right center;
+}
+
+/* 7. Employee name highlight */
+.employee-table tbody td {
+  transition: color 0.3s ease;
+}
+
+.employee-table tbody tr:hover td {
+  color: #70243f;
+}
+
+/* 8. Action button movement */
+.action-buttons button {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.action-buttons button:hover {
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 6px 14px rgba(112,36,63,0.15);
+}
+
+/* 9. Animated status badge */
+.status-badge {
+  animation: badgeAppear02 0.6s ease both;
+}
+
+@keyframes badgeAppear02 {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 10. Profile ring */
+.avatar {
+  outline: 2px solid transparent;
+  transition: outline 0.3s ease, outline-offset 0.3s ease;
+}
+
+.avatar:hover {
+  outline-color: #e879a8;
+  outline-offset: 4px;
+}
+
+/* 11. Animated topbar */
+.topbar {
+  animation: topbarAppear02 0.7s ease both;
+}
+
+@keyframes topbarAppear02 {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 12. Section reveal */
+.employee-section {
+  animation: sectionAppear02 0.9s ease both;
+}
+
+@keyframes sectionAppear02 {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 13. Input animation */
+input,
+select,
+textarea {
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #e879a8;
+  box-shadow: 0 0 0 4px rgba(232,121,168,0.13);
+}
+
+/* 14. Add employee button */
+.save-btn,
+.add-employee-btn {
+  background-size: 200% 100%;
+  transition: background-position 0.5s ease, box-shadow 0.3s ease;
+}
+
+.save-btn:hover,
+.add-employee-btn:hover {
+  background-position: right center;
+  box-shadow: 0 8px 22px rgba(232,121,168,0.3);
+}
+
+/* 15. Modal close button */
+.modal button {
+  transition: transform 0.3s ease;
+}
+
+.modal button:hover {
+  transform: scale(1.08);
+}
+
+/* 16. Notification entrance */
+.notification,
+.toast,
+.alert {
+  animation: notificationAppear02 0.55s ease both;
+}
+
+@keyframes notificationAppear02 {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 17. Loading shimmer */
+.loading-spinner {
+  animation: spinner02 1s linear infinite;
+}
+
+@keyframes spinner02 {
+  to { transform: rotate(360deg); }
+}
+
+/* 18. Empty state appearance */
+.empty-state {
+  animation: emptyState02 0.8s ease both;
+}
+
+@keyframes emptyState02 {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 19. Pagination active effect */
+.pagination button:active {
+  transform: scale(0.92);
+}
+
+/* 20. Logo animation */
+.brand-icon {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.brand-icon:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 20px rgba(232,121,168,0.4);
+}
+
+/* 21. Dashboard heading underline */
+.dashboard h1 {
+  background-image: linear-gradient(90deg, #70243f, #e879a8);
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 0% 3px;
+  transition: background-size 0.5s ease;
+}
+
+.dashboard h1:hover {
+  background-size: 100% 3px;
+}
+
+/* 22. Smooth employee avatar */
+.employee-avatar {
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.employee-avatar:hover {
+  transform: scale(1.12);
+  filter: brightness(1.08);
+}
+
+/* 23. Filter hover */
+.filter-container select:hover {
+  border-color: #e879a8;
+}
+
+/* 24. Animated divider */
+hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #e879a8,
+    #70243f,
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: dividerMove02 4s linear infinite;
+}
+
+@keyframes dividerMove02 {
+  from { background-position: 0% 0; }
+  to { background-position: 200% 0; }
+}
+
+/* ==========================================
+   PREMIUM ANIMATION PACK 03
+   ADVANCED 2D MICRO INTERACTIONS
+========================================== */
+
+/* 1. Main content background animation */
+.main-content {
+  background-size: 200% 200%;
+  animation: mainBackground03 12s ease infinite;
+}
+
+@keyframes mainBackground03 {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* 2. Floating dashboard decoration */
+.main-content::before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  top: 12%;
+  right: 8%;
+  border-radius: 50%;
+  background: rgba(232, 121, 168, 0.07);
+  filter: blur(35px);
+  pointer-events: none;
+  animation: floatingGlow03 7s ease-in-out infinite;
+}
+
+@keyframes floatingGlow03 {
+  0%, 100% { transform: translateY(0); opacity: 0.5; }
+  50% { transform: translateY(35px); opacity: 1; }
+}
+
+/* 3. Second floating decoration */
+.main-content::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  bottom: 10%;
+  left: 5%;
+  border-radius: 50%;
+  background: rgba(112, 36, 63, 0.06);
+  filter: blur(35px);
+  pointer-events: none;
+  animation: floatingGlow03B 9s ease-in-out infinite;
+}
+
+@keyframes floatingGlow03B {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(35px); }
+}
+
+/* 4. Dashboard title reveal */
+.dashboard h1 {
+  animation: titleReveal03 0.9s ease both;
+}
+
+@keyframes titleReveal03 {
+  from {
+    opacity: 0;
+    transform: translateX(-25px);
+    letter-spacing: 2px;
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+    letter-spacing: normal;
+  }
+}
+
+/* 5. Dashboard card glow */
+.stat-card:hover {
+  box-shadow:
+    0 12px 30px rgba(232, 121, 168, 0.18),
+    0 0 15px rgba(232, 121, 168, 0.10);
+}
+
+/* 6. Card content reveal */
+.stat-card > * {
+  transition: opacity 0.4s ease;
+}
+
+/* 7. Number highlight */
+.stat-card h2,
+.stat-card h3 {
+  transition: color 0.4s ease;
+}
+
+.stat-card:hover h2,
+.stat-card:hover h3 {
+  color: #70243f;
+}
+
+/* 8. Sidebar icon animation */
+.sidebar svg {
+  transition: transform 0.35s ease, color 0.35s ease;
+}
+
+.sidebar a:hover svg,
+.sidebar button:hover svg {
+  transform: translateX(5px);
+  color: #e879a8;
+}
+
+/* 9. Sidebar active glow */
+.sidebar a.active,
+.sidebar button.active {
+  box-shadow: inset 3px 0 0 #e879a8;
+}
+
+/* 10. Search field animated border */
+.search-wrapper:focus-within,
+.search-box:focus-within {
+  border-color: #e879a8;
+  box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.12);
+}
+
+/* 11. Table header text */
+.employee-table thead th {
+  transition: color 0.3s ease;
+}
+
+.employee-table thead th:hover {
+  color: #e879a8;
+}
+
+/* 12. Table row highlight */
+.employee-table tbody tr {
+  transition: background 0.35s ease, padding 0.35s ease;
+}
+
+/* 13. Employee name effect */
+.employee-table tbody td:first-child {
+  transition: color 0.3s ease;
+}
+
+.employee-table tbody tr:hover td:first-child {
+  color: #70243f;
+}
+
+/* 14. Status badge pulse */
+.status-badge {
+  animation: statusPulse03 3s ease-in-out infinite;
+}
+
+@keyframes statusPulse03 {
+  0%, 100% { box-shadow: 0 0 0 rgba(232, 121, 168, 0); }
+  50% { box-shadow: 0 0 10px rgba(232, 121, 168, 0.22); }
+}
+
+/* 15. Profile avatar glow */
+.avatar:hover,
+.employee-avatar:hover {
+  box-shadow: 0 0 0 5px rgba(232, 121, 168, 0.15);
+}
+
+/* 16. Modal content entrance */
+.modal {
+  animation: modalEntrance03 0.5s ease both;
+}
+
+@keyframes modalEntrance03 {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 17. Form labels */
+.modal label {
+  transition: color 0.3s ease;
+}
+
+.modal label:hover {
+  color: #e879a8;
+}
+
+/* 18. Input focus animation */
+.modal input:focus,
+.modal select:focus {
+  border-color: #e879a8;
+  box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.12);
+}
+
+/* 19. Close button */
+.modal .close-button:hover {
+  color: #e879a8;
+}
+
+/* 20. Save button shine */
+.save-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.save-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.25);
+  transition: left 0.6s ease;
+  pointer-events: none;
+}
+
+.save-btn:hover::after {
+  left: 130%;
+}
+
+/* 21. Pagination movement */
+.pagination button {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pagination button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 12px rgba(112, 36, 63, 0.12);
+}
+
+/* 22. Notification entrance */
+.toast,
+.notification,
+.alert {
+  animation: toastEntrance03 0.6s ease both;
+}
+
+@keyframes toastEntrance03 {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 23. Loading text */
+.loading-text {
+  animation: loadingText03 1.5s ease-in-out infinite;
+}
+
+@keyframes loadingText03 {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+/* 24. Empty state icon */
+.empty-state svg {
+  animation: emptyIcon03 3s ease-in-out infinite;
+}
+
+@keyframes emptyIcon03 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+/* 25. Smooth button press */
+button:active {
+  transform: scale(0.97);
+}
+
+/* ==========================================
+   ANIMATION PACK 04
+   LUXURY SAAS MICRO INTERACTIONS
+========================================== */
+
+/* 1. Animated gradient border */
+.stat-card {
+  background-clip: padding-box;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid rgba(232, 121, 168, 0.15);
+}
+
+.stat-card:hover {
+  border-color: #e879a8;
+}
+
+/* 2. Animated card shadow */
+.stat-card {
+  animation: cardShadow04 5s ease-in-out infinite;
+}
+
+@keyframes cardShadow04 {
+  0%, 100% {
+    box-shadow: 0 5px 18px rgba(112, 36, 63, 0.05);
+  }
+  50% {
+    box-shadow: 0 9px 25px rgba(232, 121, 168, 0.13);
+  }
+}
+
+/* 3. Card icon glow */
+.stat-card svg {
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.stat-card:hover svg {
+  filter: drop-shadow(0 5px 8px rgba(232, 121, 168, 0.5));
+  transform: translateY(-5px);
+}
+
+/* 4. Animated brand logo */
+.brand-icon {
+  animation: brandPulse04 3s ease-in-out infinite;
+}
+
+@keyframes brandPulse04 {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(232, 121, 168, 0);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(232, 121, 168, 0.35);
+  }
+}
+
+/* 5. Topbar bottom line */
+.topbar {
+  position: relative;
+}
+
+.topbar::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, #e879a8, transparent);
+  background-size: 200% 100%;
+  animation: topbarLine04 4s linear infinite;
+}
+
+@keyframes topbarLine04 {
+  from { background-position: 0 0; }
+  to { background-position: 200% 0; }
+}
+
+/* 6. Admin badge shine */
+.admin-badge {
+  transition: box-shadow 0.3s ease, color 0.3s ease;
+}
+
+.admin-badge:hover {
+  box-shadow: 0 0 14px rgba(232, 121, 168, 0.3);
+}
+
+/* 7. Profile name highlight */
+.profile {
+  transition: background 0.3s ease;
+}
+
+.profile:hover {
+  background: rgba(232, 121, 168, 0.07);
+}
+
+/* 8. Employee row entrance */
+.employee-table tbody tr {
+  animation: employeeReveal04 0.65s ease both;
+}
+
+.employee-table tbody tr:nth-child(1) { animation-delay: 0.05s; }
+.employee-table tbody tr:nth-child(2) { animation-delay: 0.10s; }
+.employee-table tbody tr:nth-child(3) { animation-delay: 0.15s; }
+.employee-table tbody tr:nth-child(4) { animation-delay: 0.20s; }
+.employee-table tbody tr:nth-child(5) { animation-delay: 0.25s; }
+
+@keyframes employeeReveal04 {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 9. Table row left highlight */
+.employee-table tbody tr {
+  position: relative;
+}
+
+.employee-table tbody tr:hover {
+  box-shadow: inset 3px 0 #e879a8;
+}
+
+/* 10. Action icon hover */
+.action-buttons svg {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.action-buttons button:hover svg {
+  transform: scale(1.2);
+  color: #70243f;
+}
+
+/* 11. Search box glow */
+.search-box:focus-within,
+.search-wrapper:focus-within {
+  animation: searchGlow04 1.8s ease-in-out infinite;
+}
+
+@keyframes searchGlow04 {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(232, 121, 168, 0.08);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(232, 121, 168, 0.17);
+  }
+}
+
+/* 12. Filter dropdown */
+.filter-container select {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filter-container select:hover {
+  border-color: #e879a8;
+  box-shadow: 0 4px 12px rgba(232, 121, 168, 0.12);
+}
+
+/* 13. Add employee button */
+.add-employee-btn {
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.add-employee-btn:hover {
+  box-shadow: 0 9px 22px rgba(232, 121, 168, 0.3);
+  transform: translateY(-4px);
+}
+
+/* 14. Logout icon */
+.logout-button svg {
+  transition: transform 0.35s ease;
+}
+
+.logout-button:hover svg {
+  transform: translateX(5px);
+}
+
+/* 15. Modal backdrop */
+.modal-overlay {
+  backdrop-filter: blur(5px);
+}
+
+/* 16. Modal form entrance */
+.modal input,
+.modal select,
+.modal textarea {
+  animation: formField04 0.5s ease both;
+}
+
+.modal input:nth-of-type(1) { animation-delay: 0.05s; }
+.modal input:nth-of-type(2) { animation-delay: 0.10s; }
+.modal input:nth-of-type(3) { animation-delay: 0.15s; }
+
+@keyframes formField04 {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 17. Modal button hover */
+.modal button:hover {
+  box-shadow: 0 6px 16px rgba(112, 36, 63, 0.13);
+}
+
+/* 18. Notification pulse */
+.notification,
+.toast {
+  animation: notificationPulse04 0.7s ease both;
+}
+
+@keyframes notificationPulse04 {
+  0% { opacity: 0; transform: translateX(25px); }
+  70% { opacity: 1; transform: translateX(-4px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* 19. Status badge hover */
+.status-badge:hover {
+  box-shadow: 0 0 12px rgba(232, 121, 168, 0.3);
+}
+
+/* 20. Pagination active */
+.pagination button.active {
+  box-shadow: 0 4px 12px rgba(112, 36, 63, 0.2);
+}
+
+/* 21. Animated page divider */
+.animated-divider {
+  height: 3px;
+  background: linear-gradient(90deg, #70243f, #e879a8, #fff0f5);
+  background-size: 200% 100%;
+  animation: dividerFlow04 4s linear infinite;
+}
+
+@keyframes dividerFlow04 {
+  from { background-position: 0 0; }
+  to { background-position: 200% 0; }
+}
+
+/* 22. Skeleton loading */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #fff0f5 25%,
+    #f9d6e4 50%,
+    #fff0f5 75%
+  );
+  background-size: 200% 100%;
+  animation: skeletonFlow04 1.5s ease infinite;
+}
+
+@keyframes skeletonFlow04 {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* 23. Empty state reveal */
+.empty-state {
+  animation: emptyReveal04 0.8s ease both;
+}
+
+@keyframes emptyReveal04 {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 24. Button click feedback */
+button:active {
+  transform: scale(0.96);
+}
+
+/* 25. Smooth links */
+a {
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #e879a8;
+}
+
+/* ==========================================
+   PREMIUM ANIMATION PACK 05
+   PRO DASHBOARD EFFECTS
+========================================== */
+
+/* 1. Activity card entrance */
+.activity-progress-card {
+  animation: activityReveal05 1s ease both;
+}
+
+@keyframes activityReveal05 {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 2. Progress ring glow */
+.progress-ring-fill {
+  filter: drop-shadow(0 0 5px rgba(232,121,168,.45));
+  transition: stroke-dashoffset 1.5s ease;
+}
+
+/* 3. Progress percentage */
+.progress-ring-text {
+  animation: percentageReveal05 1.2s ease both;
+}
+
+@keyframes percentageReveal05 {
+  from {
+    opacity: 0;
+    transform: scale(.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 4. Progress details */
+.progress-details {
+  animation: detailsReveal05 1s ease both;
+  animation-delay: .3s;
+}
+
+@keyframes detailsReveal05 {
+  from {
+    opacity: 0;
+    transform: translateX(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 5. Employee section hover */
+.employee-section {
+  transition: box-shadow .4s ease;
+}
+
+.employee-section:hover {
+  box-shadow: 0 12px 30px rgba(112,36,63,.07);
+}
+
+/* 6. Profile entrance */
+.profile {
+  animation: profileReveal05 .8s ease both;
+}
+
+@keyframes profileReveal05 {
+  from {
+    opacity: 0;
+    transform: translateX(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 7. Admin badge pulse */
+.admin-badge {
+  animation: adminPulse05 3s ease-in-out infinite;
+}
+
+@keyframes adminPulse05 {
+  0%,100% { box-shadow: 0 0 0 rgba(232,121,168,0); }
+  50% { box-shadow: 0 0 12px rgba(232,121,168,.25); }
+}
+
+/* 8. Menu item highlight */
+.menu-item {
+  transition: background .35s ease, padding-left .35s ease;
+}
+
+.menu-item:hover {
+  background: rgba(232,121,168,.10);
+  padding-left: 22px;
+}
+
+/* 9. Brand text animation */
+.brand-icon {
+  transition: transform .4s ease, filter .4s ease;
+}
+
+.brand-icon:hover {
+  filter: drop-shadow(0 0 8px rgba(232,121,168,.6));
+  transform: scale(1.12);
+}
+
+/* 10. Employee action buttons */
+.action-buttons button {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.action-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(112,36,63,.15);
+}
+
+/* 11. Employee table smooth reveal */
+.employee-table tbody tr {
+  transition: background .35s ease, box-shadow .35s ease;
+}
+
+.employee-table tbody tr:hover {
+  background: #fff0f5;
+  box-shadow: inset 3px 0 #e879a8;
+}
+
+/* 12. Search box entrance */
+.search-wrapper {
+  animation: searchReveal05 .8s ease both;
+}
+
+@keyframes searchReveal05 {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 13. Search input glow */
+.search-wrapper:focus-within {
+  box-shadow: 0 0 0 4px rgba(232,121,168,.14);
+}
+
+/* 14. Dashboard section headings */
+.employee-section h2 {
+  animation: sectionTitle05 .8s ease both;
+}
+
+@keyframes sectionTitle05 {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 15. Animated loading shimmer */
+.skeleton {
+  background-size: 200% 100%;
+  animation: shimmer05 1.6s linear infinite;
+}
+
+@keyframes shimmer05 {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* 16. Button hover glow */
+.save-btn:hover,
+.add-employee-btn:hover {
+  box-shadow: 0 8px 24px rgba(232,121,168,.30);
+}
+
+/* 17. Avatar hover effect */
+.employee-avatar {
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.employee-avatar:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 4px rgba(232,121,168,.18);
+}
+
+/* 18. Notification slide */
+.toast,
+.notification {
+  animation: toastSlide05 .5s ease both;
+}
+
+@keyframes toastSlide05 {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 19. Logout hover */
+.logout-button {
+  transition: background .3s ease, box-shadow .3s ease;
+}
+
+.logout-button:hover {
+  box-shadow: 0 7px 18px rgba(112,36,63,.15);
+}
+
+/* 20. Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   PREMIUM ANIMATION PACK 06
+   CREATIVE 2D EFFECTS
+========================================== */
+
+/* 1. Animated gradient background */
+.main-content {
+  background-image:
+    radial-gradient(circle at 10% 15%, rgba(232,121,168,.09), transparent 30%),
+    radial-gradient(circle at 90% 85%, rgba(112,36,63,.06), transparent 30%);
+  background-size: 200% 200%;
+  animation: gradientBackground06 14s ease infinite;
+}
+
+@keyframes gradientBackground06 {
+  0%, 100% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+}
+
+/* 2. Animated glowing borders */
+.stat-card,
+.activity-progress-card {
+  border: 1px solid rgba(232,121,168,.18);
+  transition: border-color .4s ease, box-shadow .4s ease;
+}
+
+.stat-card:hover,
+.activity-progress-card:hover {
+  border-color: #e879a8;
+  box-shadow: 0 12px 30px rgba(232,121,168,.17);
+}
+
+/* 3. Floating notification */
+.notification,
+.toast {
+  animation: notificationFloat06 .7s ease both;
+}
+
+@keyframes notificationFloat06 {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 4. Animated progress bar */
+.progress-bar,
+.progress-fill {
+  background-size: 200% 100%;
+  animation: progressFlow06 3s linear infinite;
+}
+
+@keyframes progressFlow06 {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* 5. Animated heading underline */
+.employee-section h2 {
+  position: relative;
+}
+
+.employee-section h2::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 3px;
+  margin-top: 7px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #70243f, #e879a8);
+  transition: width .45s ease;
+}
+
+.employee-section h2:hover::after {
+  width: 100px;
+}
+
+/* 6. Sidebar icon movement */
+.sidebar svg {
+  transition: transform .35s ease, color .35s ease;
+}
+
+.sidebar a:hover svg,
+.sidebar button:hover svg {
+  transform: translateX(5px);
+  color: #e879a8;
+}
+
+/* 7. Button ripple effect */
+.save-btn,
+.add-employee-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.save-btn::before,
+.add-employee-btn::before {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  left: 50%;
+  top: 50%;
+  border-radius: 50%;
+  background: rgba(255,255,255,.25);
+  transform: translate(-50%, -50%);
+  transition: width .5s ease, height .5s ease;
+  pointer-events: none;
+}
+
+.save-btn:hover::before,
+.add-employee-btn:hover::before {
+  width: 250px;
+  height: 250px;
+}
+
+/* 8. Glass effect */
+.stat-card {
+  backdrop-filter: blur(8px);
+}
+
+/* 9. Animated loading dots */
+.loading-dots span {
+  display: inline-block;
+  animation: loadingDots06 1.2s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: .2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: .4s;
+}
+
+@keyframes loadingDots06 {
+  0%, 80%, 100% {
+    opacity: .3;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-7px);
+  }
+}
+
+/* 10. Animated profile ring */
+.avatar {
+  transition: box-shadow .4s ease, outline-offset .4s ease;
+}
+
+.avatar:hover {
+  outline: 2px solid #e879a8;
+  outline-offset: 4px;
+  box-shadow: 0 0 18px rgba(232,121,168,.3);
+}
+
+/* 11. Employee image hover */
+.employee-avatar {
+  transition: filter .4s ease, transform .4s ease;
+}
+
+.employee-avatar:hover {
+  filter: saturate(1.2);
+  transform: scale(1.1);
+}
+
+/* 12. Animated table highlight */
+.employee-table tbody tr {
+  transition: background .35s ease, box-shadow .35s ease;
+}
+
+.employee-table tbody tr:hover {
+  background: linear-gradient(90deg, #fff0f5, #ffffff);
+  box-shadow: inset 3px 0 #e879a8;
+}
+
+/* 13. Search icon glow */
+.search-wrapper:focus-within svg {
+  filter: drop-shadow(0 0 5px rgba(232,121,168,.5));
+}
+
+/* 14. Modal entrance */
+.modal {
+  animation: modalZoom06 .45s ease both;
+}
+
+@keyframes modalZoom06 {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 15. Modal backdrop fade */
+.modal-overlay {
+  animation: modalBackdrop06 .4s ease both;
+}
+
+@keyframes modalBackdrop06 {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 16. Filter hover */
+.filter-container select:hover {
+  border-color: #e879a8;
+  box-shadow: 0 4px 12px rgba(232,121,168,.12);
+}
+
+/* 17. Status badge glow */
+.status-badge {
+  transition: box-shadow .35s ease, color .35s ease;
+}
+
+.status-badge:hover {
+  box-shadow: 0 0 12px rgba(232,121,168,.25);
+}
+
+/* 18. Pagination bounce */
+.pagination button:hover {
+  animation: paginationBounce06 .4s ease;
+}
+
+@keyframes paginationBounce06 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* 19. Dashboard content reveal */
+.dashboard {
+  animation: dashboardReveal06 .8s ease both;
+}
+
+@keyframes dashboardReveal06 {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 20. Smooth link underline */
+.sidebar a {
+  text-decoration-color: transparent;
+  transition: text-decoration-color .3s ease;
+}
+
+.sidebar a:hover {
+  text-decoration-color: #e879a8;
+}
+
+/* 21. Soft button glow */
+.logout-button:hover {
+  box-shadow: 0 7px 18px rgba(112,36,63,.17);
+}
+
+/* 22. Focus accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(232,121,168,.45);
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   PREMIUM ANIMATION PACK 07
+   ADVANCED UI MOTION
+========================================== */
+
+/* 1. Dashboard card entrance */
+.stats-grid .stat-card:nth-child(1) {
+  animation: pack07Card 0.7s ease both;
+  animation-delay: 0.1s;
+}
+
+.stats-grid .stat-card:nth-child(2) {
+  animation: pack07Card 0.7s ease both;
+  animation-delay: 0.25s;
+}
+
+.stats-grid .stat-card:nth-child(3) {
+  animation: pack07Card 0.7s ease both;
+  animation-delay: 0.4s;
+}
+
+@keyframes pack07Card {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 2. Card content hover */
+.stat-card .stat-icon,
+.stat-card .icon {
+  transition: transform 0.4s ease;
+}
+
+.stat-card:hover .stat-icon,
+.stat-card:hover .icon {
+  transform: translateY(-6px) scale(1.08);
+}
+
+/* 3. Topbar content entrance */
+.topbar > * {
+  animation: pack07Topbar 0.7s ease both;
+}
+
+@keyframes pack07Topbar {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 4. Sidebar menu entrance */
+.sidebar .menu-item {
+  animation: pack07Menu 0.5s ease both;
+}
+
+.sidebar .menu-item:nth-child(2) { animation-delay: 0.05s; }
+.sidebar .menu-item:nth-child(3) { animation-delay: 0.1s; }
+.sidebar .menu-item:nth-child(4) { animation-delay: 0.15s; }
+.sidebar .menu-item:nth-child(5) { animation-delay: 0.2s; }
+
+@keyframes pack07Menu {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 5. Employee row hover highlight */
+.employee-table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.employee-table tbody tr:hover {
+  background-color: rgba(232, 121, 168, 0.09);
+}
+
+/* 6. Employee name hover */
+.employee-table tbody td:first-child {
+  transition: color 0.3s ease;
+}
+
+.employee-table tbody tr:hover td:first-child {
+  color: #70243f;
+}
+
+/* 7. Profile image breathing effect */
+.profile .avatar {
+  animation: pack07Avatar 4s ease-in-out infinite;
+}
+
+@keyframes pack07Avatar {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(232, 121, 168, 0);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(232, 121, 168, 0.13);
+  }
+}
+
+/* 8. Progress ring animation */
+.progress-ring-fill {
+  transition: stroke-dashoffset 1.8s ease-in-out;
+}
+
+/* 9. Activity details entrance */
+.progress-details > * {
+  animation: pack07Details 0.6s ease both;
+}
+
+.progress-details > *:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+@keyframes pack07Details {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 10. Search field focus */
+.search-wrapper:focus-within {
+  border-color: #e879a8;
+  box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.12);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* 11. Button press feedback */
+.save-btn:active,
+.add-employee-btn:active {
+  transform: scale(0.96);
+}
+
+/* 12. Table action buttons */
+.action-buttons button {
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.action-buttons button:hover {
+  transform: translateY(-3px);
+}
+
+/* 13. Section entrance */
+.activity-progress-card,
+.employee-section {
+  animation: pack07Section 0.8s ease both;
+}
+
+@keyframes pack07Section {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 14. Notification entrance */
+.toast,
+.notification {
+  animation: pack07Notification 0.55s ease both;
+}
+
+@keyframes pack07Notification {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =====================================
+   ROSE PINK DASHBOARD THEME
+===================================== */
+
+:root {
+  --pink-primary: #e879a8;
+  --pink-dark: #c94f85;
+  --pink-light: #fff0f5;
+  --burgundy: #70243f;
+}
+
+/* 1. Dashboard active menu */
+.sidebar a.active,
+.sidebar button.active,
+.sidebar .menu-item.active {
+  background: linear-gradient(
+    135deg,
+    #e879a8,
+    #c94f85
+  ) !important;
+
+  color: #ffffff !important;
+  box-shadow: 0 5px 18px rgba(232, 121, 168, 0.3);
+}
+
+/* 2. Dashboard menu hover */
+.sidebar a:hover,
+.sidebar button:hover {
+  background: #e879a8 !important;
+  color: white !important;
+}
+
+/* 3. Add Employee button */
+.add-employee-btn,
+button.add-employee-btn {
+  background: linear-gradient(
+    135deg,
+    #e879a8,
+    #c94f85
+  ) !important;
+
+  color: white !important;
+  border: none !important;
+  box-shadow: 0 5px 15px rgba(232, 121, 168, 0.2);
+}
+
+.add-employee-btn:hover {
+  background: #c94f85 !important;
+  box-shadow: 0 8px 22px rgba(232, 121, 168, 0.4);
+}
+
+/* 4. Previous and Next buttons */
+.pagination button,
+.pagination a,
+.pagination .page-btn {
+  background: #fff0f5 !important;
+  color: #70243f !important;
+  border: 1px solid #f0b4cc !important;
+  transition: all 0.3s ease !important;
+}
+
+/* 5. Pagination hover */
+.pagination button:hover,
+.pagination a:hover,
+.pagination .page-btn:hover {
+  background: #e879a8 !important;
+  color: white !important;
+  border-color: #e879a8 !important;
+}
+
+/* 6. Active pagination number */
+.pagination button.active,
+.pagination .active,
+.pagination .page-btn.active {
+  background: #e879a8 !important;
+  color: white !important;
+  border-color: #e879a8 !important;
+}
+
+/* 7. Save and submit buttons */
+.save-btn,
+.modal button[type="submit"] {
+  background: linear-gradient(
+    135deg,
+    #e879a8,
+    #c94f85
+  ) !important;
+
+  color: white !important;
+}
+
+/* 8. Dashboard heading selection */
+::selection {
+  background: #e879a8;
+  color: white;
+}
+
+/* 9. Dashboard heading underline */
+.dashboard h1::after {
+  background: linear-gradient(
+    90deg,
+    #e879a8,
+    #c94f85
+  );
+}
+
+/* 10. Pink button focus */
+button:focus-visible {
+  outline: 3px solid rgba(232, 121, 168, 0.4);
+  outline-offset: 3px;
+}
+/* =================================
+   FIX DASHBOARD HEADING VISIBILITY
+================================= */
+
+.dashboard h1,
+.main-content h1 {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  color: #70243f !important;
+  -webkit-text-fill-color: #70243f !important;
+
+  font-size: 32px !important;
+  font-weight: 800 !important;
+
+  transform: none !important;
+
+  margin-bottom: 12px !important;
+  position: relative;
+  z-index: 2;
+}
+
+/* Dashboard subtitle */
+.dashboard p,
+.main-content > p {
+  color: #8f7180;
+}
+
+/* Pink heading underline */
+.dashboard h1::after,
+.main-content h1::after {
+  background: linear-gradient(
+    90deg,
+    #e879a8,
+    #c94f85
+  ) !important;
+}
+/* =====================================
+   TOTAL EMPLOYEES - ANIMATED BORDER
+===================================== */
+
+/* Remove diagonal shine line */
+.total-card::before,
+.total-card::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Pink animated border */
+.total-card {
+  position: relative;
+  border: 1.5px solid #f0b4cc !important;
+  animation: totalBorderGlow 3s ease-in-out infinite !important;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Border glow animation */
+@keyframes totalBorderGlow {
+  0%, 100% {
+    border-color: #f0b4cc;
+    box-shadow: 0 5px 18px rgba(232, 121, 168, 0.06);
+  }
+
+  50% {
+    border-color: #e879a8;
+    box-shadow: 0 5px 25px rgba(232, 121, 168, 0.22);
+  }
+}
+
+/* Hover effect */
+.total-card:hover {
+  border-color: #c94f85 !important;
+  box-shadow: 0 12px 30px rgba(232, 121, 168, 0.22) !important;
+}
+/* REMOVE DIAGONAL LINES FROM ACTIVE & INACTIVE CARDS */
+
+.active-card::before,
+.active-card::after,
+.inactive-card::before,
+.inactive-card::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* KEEP PINK ANIMATED BORDER */
+
+.active-card,
+.inactive-card {
+  position: relative;
+  border: 1.5px solid #f0b4cc !important;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.active-card:hover,
+.inactive-card:hover {
+  border-color: #e879a8 !important;
+  box-shadow: 0 10px 25px rgba(232, 121, 168, 0.2);
+}
+/* EMS LOGO - ROSE PINK THEME */
+
+.brand-icon {
+  background: linear-gradient(
+    135deg,
+    #e879a8,
+    #c94f85
+  ) !important;
+
+  color: #ffffff !important;
+  border: 1px solid #e879a8 !important;
+
+  box-shadow: 0 5px 18px rgba(232, 121, 168, 0.3) !important;
+
+  transition: all 0.4s ease !important;
+}
+
+.brand-icon:hover {
+  background: #c94f85 !important;
+  box-shadow: 0 0 22px rgba(232, 121, 168, 0.5) !important;
+}
+/* EMPLOYEE ACTIVITY - PERCENTAGE SIZE FIX */
+
+.progress-ring-text {
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  text-align: center !important;
+  line-height: 1.2 !important;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+  white-space: nowrap;
+}
+
+/* Active label inside circle */
+.progress-ring-text span {
+  font-size: 10px !important;
+  font-weight: 600 !important;
+}
+/* EMPLOYEE ACTIVITY - FIT TEXT INSIDE CIRCLE */
+
+.progress-ring-text {
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  letter-spacing: -0.5px !important;
+  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+.progress-ring-text span {
+  font-size: 9px !important;
+  line-height: 1.2 !important;
+}
+
+.progress-ring-text strong {
+  font-size: 12px !important;
+  white-space: nowrap !important;
+}
+/* ==========================================
+   PREMIUM ANIMATION PACK 08
+   ADDITIONAL EFFECTS - 2D ONLY
+   EXISTING ANIMATIONS PRESERVED
+========================================== */
+
+/* 1. Pink card border glow */
+.stat-card {
+  transition: border-color .4s ease,
+              box-shadow .4s ease !important;
+}
+
+.stat-card:hover {
+  border-color: #e879a8 !important;
+  box-shadow: 0 12px 30px rgba(232,121,168,.22);
+}
+
+/* 2. Floating employee icons */
+.stat-card svg {
+  animation: employeeIconFloat08 4s ease-in-out infinite;
+}
+
+@keyframes employeeIconFloat08 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* 3. Animated button shine */
+.add-employee-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.add-employee-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.35),
+    transparent
+  );
+  transition: left .7s ease;
+  pointer-events: none;
+}
+
+.add-employee-btn:hover::after {
+  left: 130%;
+}
+
+/* 4. Sidebar menu highlight */
+.sidebar a,
+.sidebar button {
+  transition: background .35s ease,
+              color .35s ease,
+              padding-left .35s ease;
+}
+
+/* 5. Profile avatar pulse */
+.profile .avatar {
+  animation: profilePulse08 3s ease-in-out infinite;
+}
+
+@keyframes profilePulse08 {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(232,121,168,0);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(232,121,168,.15);
+  }
+}
+
+/* 6. Employee table highlight */
+.employee-table tbody tr {
+  transition: background .35s ease,
+              box-shadow .35s ease;
+}
+
+.employee-table tbody tr:hover {
+  background: #fff0f5;
+  box-shadow: inset 3px 0 #e879a8;
+}
+
+/* 7. Search focus glow */
+.search-wrapper:focus-within {
+  box-shadow: 0 0 0 4px rgba(232,121,168,.13);
+}
+
+/* 8. Progress ring glow */
+.progress-ring-fill {
+  filter: drop-shadow(0 0 4px rgba(232,121,168,.4));
+}
+
+/* 9. Animated section heading */
+.employee-section h2 {
+  transition: color .35s ease;
+}
+
+.employee-section h2:hover {
+  color: #c94f85;
+}
+
+/* 10. Pagination hover */
+.pagination button {
+  transition: background .3s ease,
+              color .3s ease,
+              box-shadow .3s ease;
+}
+
+.pagination button:hover {
+  background: #e879a8 !important;
+  color: white !important;
+  box-shadow: 0 5px 15px rgba(232,121,168,.25);
+}
+
+/* 11. Notification entrance */
+.toast,
+.notification {
+  animation: notificationEntrance08 .6s ease both;
+}
+
+@keyframes notificationEntrance08 {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 12. Status badge highlight */
+.status-badge {
+  transition: box-shadow .35s ease;
+}
+
+.status-badge:hover {
+  box-shadow: 0 0 12px rgba(232,121,168,.3);
+}
+
+/* 13. Modal entrance */
+.modal {
+  animation: modalEntrance08 .5s ease both;
+}
+
+@keyframes modalEntrance08 {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 14. Employee avatar hover */
+.employee-avatar {
+  transition: transform .35s ease,
+              box-shadow .35s ease;
+}
+
+.employee-avatar:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px rgba(232,121,168,.2);
+}
+
+/* =================================
+   PREMIUM ANIMATED BACKGROUND
+================================= */
+
+.main-content {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(
+        120deg,
+        #fff7fa,
+        #fff0f5,
+        #ffffff,
+        #fce7f3,
+        #fff7fa
+    );
+    background-size: 300% 300%;
+    animation: roseBackgroundFlow 18s ease infinite;
+}
+
+@keyframes roseBackgroundFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Floating Pink Glow */
+
+.main-content::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: 8%;
+    right: 5%;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(232, 121, 168, 0.18),
+        transparent 70%
+    );
+    filter: blur(25px);
+    animation: roseGlowFloat 12s ease-in-out infinite alternate;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes roseGlowFloat {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(-60px, 45px) scale(1.2);
+    }
+    100% {
+        transform: translate(25px, 90px) scale(0.9);
+    }
+}
+
+/* Second Background Glow */
+
+.main-content::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    bottom: 5%;
+    left: 5%;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(112, 36, 63, 0.10),
+        transparent 70%
+    );
+    filter: blur(30px);
+    animation: burgundyGlowFloat 15s ease-in-out infinite alternate;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes burgundyGlowFloat {
+    0% {
+        transform: translate(0, 0) scale(0.9);
+    }
+    50% {
+        transform: translate(70px, -40px) scale(1.2);
+    }
+    100% {
+        transform: translate(20px, -80px) scale(1);
+    }
+}
+
+/* Smooth Dashboard Background */
+
+.main-content > * {
+    position: relative;
+    z-index: 1;
+}
+/* PREMIUM DASHBOARD BACKGROUND */
+
+.main-content {
+    position: relative;
+    isolation: isolate;
+}
+
+.dashboard-bg-animation {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.dashboard-bg-animation span {
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(232, 121, 168, 0.22),
+        rgba(232, 121, 168, 0.02)
+    );
+    animation: floatingBackgroundBubble 12s ease-in-out infinite alternate;
+}
+
+.dashboard-bg-animation span:nth-child(1) {
+    width: 180px;
+    height: 180px;
+    top: 8%;
+    left: 10%;
+}
+
+.dashboard-bg-animation span:nth-child(2) {
+    width: 250px;
+    height: 250px;
+    top: 35%;
+    right: 8%;
+    animation-delay: 2s;
+}
+
+.dashboard-bg-animation span:nth-child(3) {
+    width: 130px;
+    height: 130px;
+    bottom: 12%;
+    left: 30%;
+    animation-delay: 4s;
+}
+
+.dashboard-bg-animation span:nth-child(4) {
+    width: 220px;
+    height: 220px;
+    bottom: 5%;
+    right: 25%;
+    animation-delay: 1s;
+}
+
+.dashboard-bg-animation span:nth-child(5) {
+    width: 100px;
+    height: 100px;
+    top: 20%;
+    right: 40%;
+    animation-delay: 3s;
+}
+
+.dashboard-bg-animation span:nth-child(6) {
+    width: 160px;
+    height: 160px;
+    bottom: 35%;
+    left: 5%;
+    animation-delay: 5s;
+}
+
+@keyframes floatingBackgroundBubble {
+    0% {
+        transform: translate(0, 0) scale(0.9);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: translate(35px, -45px) scale(1.2);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate(-25px, 30px) scale(1);
+        opacity: 0.4;
+    }
+  }
+  /* =====================================
+   LOGIN PAGE - ROSE PINK THEME
+===================================== */
+
+/* Employee Management Heading */
+.auth-container h1,
+.auth-container h2,
+.login-container h1,
+.login-container h2,
+.auth-card h1,
+.auth-card h2 {
+    color: #c94f85 !important;
+}
+
+/* Login and Register Buttons */
+.auth-container button,
+.login-container button,
+.auth-card button {
+    background: linear-gradient(
+        135deg,
+        #e879a8,
+        #c94f85
+    ) !important;
+
+    color: #ffffff !important;
+    border: none !important;
+    transition: all 0.35s ease !important;
+}
+
+/* Button Hover */
+.auth-container button:hover,
+.login-container button:hover,
+.auth-card button:hover {
+    background: linear-gradient(
+        135deg,
+        #c94f85,
+        #70243f
+    ) !important;
+
+    box-shadow: 0 8px 22px rgba(201, 79, 133, 0.3);
+    transform: translateY(-3px);
+}
+
+/* Register Text */
+.auth-container a,
+.login-container a,
+.auth-card a {
+    color: #c94f85 !important;
+    font-weight: 700 !important;
+    transition: color 0.3s ease;
+}
+
+.auth-container a:hover,
+.login-container a:hover,
+.auth-card a:hover {
+    color: #70243f !important;
+}
+
+/* Input Focus */
+.auth-container input:focus,
+.login-container input:focus,
+.auth-card input:focus {
+    border-color: #e879a8 !important;
+    box-shadow: 0 0 0 4px rgba(232, 121, 168, 0.15) !important;
+    outline: none !important;
+}
+
+/* Login Card Border */
+.auth-container,
+.login-container,
+.auth-card {
+    border-color: #f3c1d6 !important;
+}
+
+/* =====================================
+   END LOGIN PINK THEME
+===================================== */
+/* =====================================
+   PREMIUM LOGIN ANIMATION PACK
+===================================== */
+
+/* Login Card Entrance */
+@keyframes loginCardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Floating Login Card */
+@keyframes loginCardFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* Heading Gradient */
+@keyframes loginHeadingGlow {
+    0%, 100% {
+        text-shadow: 0 0 0 rgba(232, 121, 168, 0);
+    }
+    50% {
+        text-shadow: 0 4px 18px rgba(232, 121, 168, 0.3);
+    }
+}
+
+/* Button Shine */
+@keyframes loginButtonShine {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 150%;
+    }
+}
+
+/* Card Animation */
+.auth-card,
+.login-card,
+.auth-container,
+.login-container {
+    animation:
+        loginCardEntrance 0.9s ease-out both,
+        loginCardFloat 6s ease-in-out 1s infinite !important;
+
+    transition: box-shadow 0.4s ease !important;
+}
+
+/* Heading Animation */
+.auth-card h1,
+.auth-card h2,
+.login-card h1,
+.login-card h2,
+.auth-container h1,
+.login-container h1 {
+    animation: loginHeadingGlow 3s ease-in-out infinite;
+}
+
+/* Input Animation */
+.auth-card input,
+.login-card input,
+.auth-container input,
+.login-container input {
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease !important;
+}
+
+.auth-card input:hover,
+.login-card input:hover,
+.auth-container input:hover,
+.login-container input:hover {
+    border-color: #e879a8 !important;
+}
+
+/* Button Animation */
+.auth-card button,
+.login-card button,
+.auth-container button,
+.login-container button {
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+.auth-card button::after,
+.login-card button::after,
+.auth-container button::after,
+.login-container button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 45%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: skewX(-20deg);
+    animation: loginButtonShine 4s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.auth-card button:hover,
+.login-card button:hover,
+.auth-container button:hover,
+.login-container button:hover {
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow: 0 10px 25px rgba(201, 79, 133, 0.3);
+}
+
+/* Register Link Animation */
+.auth-card a,
+.login-card a,
+.auth-container a,
+.login-container a {
+    transition:
+        color 0.3s ease,
+        letter-spacing 0.3s ease !important;
+}
+
+.auth-card a:hover,
+.login-card a:hover,
+.auth-container a:hover,
+.login-container a:hover {
+    color: #70243f !important;
+    letter-spacing: 0.5px;
+}
+
+/* Soft Pink Card Shadow */
+.auth-card:hover,
+.login-card:hover,
+.auth-container:hover,
+.login-container:hover {
+    box-shadow: 0 20px 50px rgba(201, 79, 133, 0.18);
+}
+
+/* ==========================================
+   PREMIUM PINK ANIMATED PAGE BACKGROUND
+========================================== */
+
+body {
+    position: relative;
+    background: linear-gradient(
+        120deg,
+        #fff0f5,
+        #ffe1ed,
+        #fff7fa,
+        #fbd4e5,
+        #fff0f5
+    ) !important;
+
+    background-size: 400% 400% !important;
+    animation: pinkPageFlow 16s ease infinite !important;
+    overflow-x: hidden;
+}
+
+@keyframes pinkPageFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Floating Glow Lights */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(232,121,168,.30), transparent 20%),
+        radial-gradient(circle at 85% 25%, rgba(255,255,255,.85), transparent 22%),
+        radial-gradient(circle at 75% 80%, rgba(201,79,133,.18), transparent 25%),
+        radial-gradient(circle at 20% 85%, rgba(255,182,213,.35), transparent 22%);
+
+    background-size: 150% 150%;
+    animation: pinkGlowMovement 14s ease-in-out infinite alternate;
+}
+
+@keyframes pinkGlowMovement {
+    0% {
+        transform: scale(1);
+        background-position: 0% 0%;
+        opacity: .65;
+    }
+    50% {
+        transform: scale(1.08);
+        background-position: 100% 50%;
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        background-position: 50% 100%;
+        opacity: .7;
+    }
+}
+
+/* Animated Sparkle Dots */
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,.95) 2px, transparent 3px),
+        radial-gradient(circle, rgba(201,79,133,.35) 2px, transparent 3px),
+        radial-gradient(circle, rgba(255,255,255,.8) 3px, transparent 4px),
+        radial-gradient(circle, rgba(232,121,168,.3) 2px, transparent 3px);
+
+    background-size: 150px 150px, 210px 210px, 270px 270px, 190px 190px;
+
+    background-position: 0 0, 50px 80px, 120px 30px, 80px 150px;
+
+    animation: pinkSparkleMovement 20s linear infinite;
+}
+
+@keyframes pinkSparkleMovement {
+    0% {
+        background-position: 0 0, 50px 80px, 120px 30px, 80px 150px;
+    }
+    100% {
+        background-position: 150px -150px, -100px 250px, 300px -200px, -120px 300px;
+    }
+}
+
+/* Keep Application Content Above Background */
+
+#root {
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================================
+   LUXURY PINK BACKGROUND ANIMATION PACK
+========================================= */
+
+#root {
+    isolation: isolate;
+}
+
+/* Moving Light Orbs */
+#root::before {
+    content: "";
+    position: fixed;
+    inset: -10%;
+    z-index: 0;
+    pointer-events: none;
+
+    background:
+        radial-gradient(circle at 15% 25%, rgba(232,121,168,.22), transparent 16%),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,.85), transparent 18%),
+        radial-gradient(circle at 75% 75%, rgba(201,79,133,.15), transparent 20%),
+        radial-gradient(circle at 25% 85%, rgba(255,182,213,.28), transparent 17%);
+
+    background-size: 160% 160%;
+    animation: luxuryPinkOrbs 18s ease-in-out infinite alternate;
+}
+
+@keyframes luxuryPinkOrbs {
+    0% {
+        background-position: 0% 0%;
+        transform: scale(1);
+    }
+    50% {
+        background-position: 100% 50%;
+        transform: scale(1.08);
+    }
+    100% {
+        background-position: 30% 100%;
+        transform: scale(1);
+    }
+}
+
+/* Moving Light Wave */
+#root > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Floating Background Particles */
+#root::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,.9) 2px, transparent 3px),
+        radial-gradient(circle, rgba(232,121,168,.35) 3px, transparent 4px),
+        radial-gradient(circle, rgba(255,255,255,.8) 1.5px, transparent 3px),
+        radial-gradient(circle, rgba(112,36,63,.16) 2px, transparent 3px);
+
+    background-size: 180px 180px, 240px 240px, 130px 130px, 300px 300px;
+
+    animation: luxuryParticleDrift 25s linear infinite;
+}
+
+@keyframes luxuryParticleDrift {
+    0% {
+        background-position: 0 0, 40px 80px, 100px 20px, 150px 100px;
+    }
+    50% {
+        background-position: 90px -100px, -80px 150px, 180px -80px, 50px 200px;
+    }
+    100% {
+        background-position: 180px -200px, -160px 300px, 260px -160px, -50px 300px;
+    }
+}
+
+/* Soft Ambient Glow */
+@keyframes luxuryAmbientGlow {
+    0%, 100% {
+        opacity: .35;
+        filter: blur(20px);
+    }
+    50% {
+        opacity: .75;
+        filter: blur(35px);
+    }
+}
+
+/* =================================
+   PINK SPARKLE PARTICLE ANIMATIONS
+================================= */
+
+.extra-pink-background {
+    contain: paint;
+}
+
+/* Floating Sparkles */
+.extra-pink-background::before {
+    content: "✦  ·  ✧  ·  ✦  ·  ✧";
+    position: absolute;
+    top: 15%;
+    left: 5%;
+    width: 90%;
+    color: rgba(201, 79, 133, 0.35);
+    font-size: 22px;
+    letter-spacing: 65px;
+    white-space: nowrap;
+    animation: sparkleDrift 12s linear infinite;
+}
+
+.extra-pink-background::after {
+    content: "✧  ·  ✦  ·  ✧  ·  ✦";
+    position: absolute;
+    bottom: 15%;
+    left: 10%;
+    width: 90%;
+    color: rgba(232, 121, 168, 0.4);
+    font-size: 18px;
+    letter-spacing: 75px;
+    white-space: nowrap;
+    animation: sparkleDrift 16s linear infinite reverse;
+}
+
+@keyframes sparkleDrift {
+    0% {
+        transform: translate(0, 0);
+        opacity: 0.2;
+    }
+    50% {
+        transform: translate(25px, -35px);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translate(-15px, 15px);
+        opacity: 0.25;
+    }
+}
+
+/* Extra Glowing Dots */
+.extra-pink-background .pink-orb {
+    box-shadow:
+        0 0 35px rgba(232, 121, 168, 0.12),
+        0 0 65px rgba(201, 79, 133, 0.08);
+}
+
+/* Ring Glow */
+.extra-pink-background .pink-ring {
+    box-shadow:
+        0 0 20px rgba(232, 121, 168, 0.12),
+        inset 0 0 20px rgba(232, 121, 168, 0.08);
+}
+
+/* Smooth Light Movement */
+.extra-pink-background .pink-light {
+    box-shadow: 0 0 18px rgba(232, 121, 168, 0.35);
+}
+
+/* ==========================================
+   PINK AURORA BACKGROUND ANIMATION PACK
+========================================== */
+
+/* Aurora Wave 1 */
+.extra-pink-background .pink-orb.orb-one {
+    animation:
+        extraOrbFloat 14s ease-in-out infinite alternate,
+        auroraPulseOne 7s ease-in-out infinite;
+}
+
+@keyframes auroraPulseOne {
+    0%, 100% {
+        filter: blur(8px);
+        opacity: .35;
+    }
+    50% {
+        filter: blur(24px);
+        opacity: .85;
+    }
+}
+
+/* Aurora Wave 2 */
+.extra-pink-background .pink-orb.orb-two {
+    animation:
+        extraOrbFloat 16s ease-in-out infinite alternate,
+        auroraPulseTwo 9s ease-in-out infinite;
+}
+
+@keyframes auroraPulseTwo {
+    0%, 100% {
+        opacity: .25;
+        scale: 1;
+    }
+    50% {
+        opacity: .8;
+        scale: 1.3;
+    }
+}
+
+/* Floating Light Trails */
+.extra-pink-background .pink-light {
+    animation:
+        extraLightMove 10s ease-in-out infinite alternate,
+        lightTrailGlow 3s ease-in-out infinite;
+}
+
+@keyframes lightTrailGlow {
+    0%, 100% {
+        opacity: .2;
+        filter: blur(2px);
+    }
+    50% {
+        opacity: .9;
+        filter: blur(7px);
+    }
+}
+
+/* Animated Ring Expansion */
+.extra-pink-background .pink-ring.ring-one {
+    animation:
+        extraRingPulse 8s ease-in-out infinite,
+        ringExpansion 12s ease-in-out infinite;
+}
+
+@keyframes ringExpansion {
+    0%, 100% {
+        border-color: rgba(232,121,168,.12);
+    }
+    50% {
+        border-color: rgba(201,79,133,.5);
+    }
+}
+
+/* Extra Background Glow */
+.extra-pink-background .pink-orb.orb-three {
+    background: radial-gradient(
+        circle,
+        rgba(255,182,213,.35),
+        rgba(232,121,168,.12) 45%,
+        transparent 75%
+    );
+}
+
+/* Floating Movement */
+.extra-pink-background .pink-orb.orb-four {
+    animation-duration: 19s;
+}
+
+/* Ambient Background Shine */
+.extra-pink-background {
+    background:
+        radial-gradient(
+            ellipse at 20% 30%,
+            rgba(255,255,255,.12),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 80% 70%,
+            rgba(232,121,168,.08),
+            transparent 50%
+        );
+    animation: extraAmbientShift 15s ease-in-out infinite alternate;
+}
+
+@keyframes extraAmbientShift {
+    0% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 50% 100%;
+    }
+}
+
+/* =========================================
+   PREMIUM FLOATING PARTICLE PACK 02
+========================================= */
+
+/* Floating Particle Layer */
+.extra-pink-background {
+    overflow: hidden;
+}
+
+/* Small Floating Bubbles */
+.extra-pink-background .pink-orb {
+    will-change: transform, opacity;
+}
+
+/* Extra Diamond Sparkles */
+.extra-pink-background .pink-ring::before {
+    content: "✧";
+    position: absolute;
+    top: 20%;
+    left: 25%;
+    color: rgba(201, 79, 133, 0.45);
+    font-size: 22px;
+    animation: diamondSparkle 4s ease-in-out infinite;
+}
+
+.extra-pink-background .pink-ring::after {
+    content: "✦";
+    position: absolute;
+    bottom: 15%;
+    right: 20%;
+    color: rgba(232, 121, 168, 0.55);
+    font-size: 18px;
+    animation: diamondSparkle 5s ease-in-out infinite reverse;
+}
+
+@keyframes diamondSparkle {
+    0%, 100% {
+        opacity: 0.15;
+        transform: scale(0.6) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.4) rotate(35deg);
+    }
+}
+
+/* Floating Tiny Light Dots */
+.extra-pink-background .pink-light::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #f7b6d0;
+    box-shadow: 0 0 18px rgba(232, 121, 168, 0.8);
+    animation: tinyLightPulse 3s ease-in-out infinite;
+}
+
+@keyframes tinyLightPulse {
+    0%, 100% {
+        transform: scale(0.5);
+        opacity: 0.3;
+    }
+    50% {
+        transform: scale(1.5);
+        opacity: 1;
+    }
+}
+
+/* Soft Floating Shine */
+.extra-pink-background .pink-orb.orb-one {
+    transition: filter 1s ease;
+}
+
+.extra-pink-background .pink-orb.orb-one:hover {
+    filter: blur(30px);
+}
+
+/* Background Glow Pulse */
+@keyframes backgroundGlowPulse {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 0.9;
+    }
+}
+
+.extra-pink-background .pink-ring {
+    animation:
+        extraRingPulse 8s ease-in-out infinite,
+        backgroundGlowPulse 5s ease-in-out infinite;
+}
+
+/* DASHBOARD BACKGROUND ALIGNMENT FIX */
+
+.main-content {
+    position: relative !important;
+    isolation: isolate;
+}
+
+.dashboard-bg-animation {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: -1 !important;
+    overflow: hidden !important;
+}
+
+.extra-pink-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: -2 !important;
+}
+
+.main-content > header,
+.main-content > section {
+    position: relative;
+    z-index: 1;
+}
+/* =========================================
+   EMS LAYOUT ALIGNMENT FIX
+   Existing animations are preserved
+========================================= */
+
+/* MAIN APP LAYOUT */
+.app {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  min-height: 100vh !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* SIDEBAR ALIGNMENT */
+.app > .sidebar {
+  width: 250px !important;
+  min-width: 250px !important;
+  min-height: 100vh !important;
+  flex-shrink: 0 !important;
+  position: relative;
+  z-index: 5;
+}
+
+/* MAIN DASHBOARD ALIGNMENT */
+.app > .main-content {
+  flex: 1 1 auto !important;
+  width: calc(100% - 250px) !important;
+  min-width: 0 !important;
+  position: relative;
+  z-index: 1;
+  padding: 35px 40px !important;
+}
+
+/* DASHBOARD HEADER */
+.app .topbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* STATISTICS - EVEN ALIGNMENT */
+.app .stats-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+  width: 100%;
+  align-items: stretch;
+}
+
+/* ALL STAT CARDS */
+.app .stat-card,
+.app .activity-progress-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 230px;
+}
+
+/* EMPLOYEE SECTION */
+.app .employee-section {
+  width: 100%;
+  min-width: 0;
+  margin-top: 25px;
+}
+
+/* BACKGROUND ANIMATION LAYERS */
+.app .extra-pink-background,
+.app .dashboard-bg-animation {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* KEEP CONTENT ABOVE BACKGROUND */
+.app > .sidebar,
+.app > .main-content {
+  isolation: isolate;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .app > .sidebar {
+    width: 200px !important;
+    min-width: 200px !important;
+  }
+
+  .app > .main-content {
+    width: calc(100% - 200px) !important;
+    padding: 25px !important;
+  }
+
+  .app .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .app {
+    flex-direction: column !important;
+  }
+
+  .app > .sidebar {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: auto !important;
+  }
+
+  .app > .main-content {
+    width: 100% !important;
+    padding: 20px 14px !important;
+  }
+
+  .app .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+/* ==========================================
+   EMS PREMIUM PINK BACKGROUND ANIMATIONS 09
+   ========================================== */
+
+.app {
+  position: relative;
+  isolation: isolate;
+  background: #fff7fa;
+}
+
+/* ANIMATED BACKGROUND */
+.app > .main-content {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* SOFT PINK GLOW */
+.app > .main-content::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  top: 5%;
+  right: -100px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(232, 121, 168, 0.20),
+    rgba(255, 255, 255, 0)
+  );
+  filter: blur(25px);
+  pointer-events: none;
+  z-index: -1;
+  animation: emsPinkGlow09 12s ease-in-out infinite alternate;
+}
+
+.app > .main-content::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  bottom: 5%;
+  left: -100px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(201, 79, 133, 0.15),
+    transparent 70%
+  );
+  filter: blur(30px);
+  pointer-events: none;
+  z-index: -1;
+  animation: emsPinkGlow09 15s ease-in-out infinite alternate-reverse;
+}
+
+/* FLOATING ORBS */
+.app .dashboard-bg-animation span:nth-child(1) {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  top: 15%;
+  left: 15%;
+  border-radius: 50%;
+  background: rgba(232, 121, 168, 0.12);
+  animation: emsOrb09 9s ease-in-out infinite;
+}
+
+.app .dashboard-bg-animation span:nth-child(2) {
+  position: absolute;
+  width: 65px;
+  height: 65px;
+  top: 55%;
+  right: 12%;
+  border-radius: 50%;
+  background: rgba(201, 79, 133, 0.12);
+  animation: emsOrb09 12s ease-in-out infinite reverse;
+}
+
+.app .dashboard-bg-animation span:nth-child(3) {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  bottom: 8%;
+  left: 35%;
+  border-radius: 50%;
+  background: rgba(255, 182, 193, 0.15);
+  animation: emsOrb09 14s ease-in-out infinite;
+}
+
+.app .dashboard-bg-animation span:nth-child(4) {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  top: 35%;
+  right: 35%;
+  border-radius: 50%;
+  background: rgba(232, 121, 168, 0.14);
+  animation: emsOrb09 10s ease-in-out infinite reverse;
+}
+
+.app .dashboard-bg-animation span:nth-child(5) {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 75%;
+  right: 45%;
+  border-radius: 50%;
+  background: rgba(255, 192, 203, 0.20);
+  animation: emsOrb09 11s ease-in-out infinite;
+}
+
+.app .dashboard-bg-animation span:nth-child(6) {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  top: 10%;
+  right: 8%;
+  border-radius: 50%;
+  background: rgba(201, 79, 133, 0.10);
+  animation: emsOrb09 13s ease-in-out infinite reverse;
+}
+
+/* ANIMATION KEYFRAMES */
+@keyframes emsPinkGlow09 {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(-35px, 35px) scale(1.2);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(25px, -25px) scale(0.9);
+    opacity: 0.65;
+  }
+}
+
+@keyframes emsOrb09 {
+  0%, 100% {
+    transform: translate(0, 0);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate(35px, -45px);
+    opacity: 0.85;
+  }
+}
+/* =====================================
+   EMS BACKGROUND ANIMATIONS PACK 10
+   ===================================== */
+
+.app > .main-content {
+  background-color: #fff7fa;
+}
+
+/* ANIMATED FLOATING LIGHTS */
+.app > .main-content .dashboard-bg-animation {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* PINK LIGHT WAVES */
+.app > .main-content .dashboard-bg-animation::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  top: 10%;
+  left: 15%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(232, 121, 168, 0.16),
+    rgba(255, 255, 255, 0) 70%
+  );
+  animation: pinkWave10 16s ease-in-out infinite alternate;
+}
+
+/* BURGUNDY GLOW */
+.app > .main-content .dashboard-bg-animation::after {
+  content: "";
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  right: 5%;
+  bottom: 5%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(112, 36, 63, 0.10),
+    transparent 70%
+  );
+  animation: burgundyWave10 13s ease-in-out infinite alternate;
+}
+
+/* FLOATING ORB EFFECTS */
+@keyframes pinkWave10 {
+  0% {
+    transform: translate(0, 0) scale(0.8);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translate(100px, 70px) scale(1.2);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-40px, 120px) scale(1);
+    opacity: 0.5;
+  }
+}
+
+@keyframes burgundyWave10 {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translate(-90px, -60px) scale(1.3);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(40px, -100px) scale(0.9);
+    opacity: 0.4;
+  }
+}
+
+/* SOFT ANIMATED BACKGROUND SHIMMER */
+.app > .main-content {
+  background-size: 200% 200%;
+  animation: backgroundShimmer10 18s ease infinite;
+}
+
+@keyframes backgroundShimmer10 {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* =========================================
+   EMS BACKGROUND ANIMATION PACK 11
+   ========================================= */
+
+/* FLOATING PINK PARTICLES */
+.app > .main-content .dashboard-bg-animation span {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  width: 14px;
+  height: 14px;
+  top: 15%;
+  left: 20%;
+  background: rgba(232, 121, 168, 0.35);
+  animation: particleFloat11 8s infinite ease-in-out;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  width: 20px;
+  height: 20px;
+  top: 35%;
+  right: 18%;
+  background: rgba(201, 79, 133, 0.22);
+  animation: particleFloat11 11s infinite ease-in-out reverse;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  width: 10px;
+  height: 10px;
+  bottom: 20%;
+  left: 35%;
+  background: rgba(112, 36, 63, 0.22);
+  animation: particleFloat11 9s infinite ease-in-out;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  width: 25px;
+  height: 25px;
+  top: 65%;
+  right: 30%;
+  background: rgba(255, 182, 193, 0.4);
+  animation: particleFloat11 12s infinite ease-in-out reverse;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  width: 12px;
+  height: 12px;
+  top: 80%;
+  left: 12%;
+  background: rgba(232, 121, 168, 0.3);
+  animation: particleFloat11 10s infinite ease-in-out;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  width: 18px;
+  height: 18px;
+  top: 12%;
+  right: 40%;
+  background: rgba(201, 79, 133, 0.2);
+  animation: particleFloat11 13s infinite ease-in-out;
+}
+
+/* FLOATING MOTION */
+@keyframes particleFloat11 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+
+  25% {
+    transform: translate(30px, -35px) scale(1.3);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translate(-20px, -65px) scale(0.8);
+    opacity: 0.5;
+  }
+
+  75% {
+    transform: translate(40px, -20px) scale(1.2);
+    opacity: 0.9;
+  }
+}
+
+/* ANIMATED SPARKLE LIGHTS */
+.app > .main-content .dashboard-bg-animation {
+  background-image:
+    radial-gradient(circle, rgba(232,121,168,.35) 1px, transparent 2px),
+    radial-gradient(circle, rgba(201,79,133,.22) 1px, transparent 2px),
+    radial-gradient(circle, rgba(255,182,193,.4) 2px, transparent 3px);
+
+  background-size: 85px 85px, 125px 125px, 170px 170px;
+
+  animation: sparkleMove11 25s linear infinite;
+}
+
+@keyframes sparkleMove11 {
+  0% {
+    background-position: 0 0, 20px 30px, 50px 80px;
+  }
+
+  100% {
+    background-position: 170px 170px, -130px 150px, 200px -100px;
+  }
+}
+
+/* SOFT PINK LIGHT PULSE */
+.app > .main-content .dashboard-bg-animation {
+  opacity: 1;
+  filter: saturate(1.15);
+}
+/* ==========================================
+   EMS DIFFERENT BACKGROUND ANIMATIONS 12
+   ========================================== */
+
+/* 1. AURORA LIGHT */
+.app > .main-content {
+  position: relative;
+  isolation: isolate;
+}
+
+.app > .main-content .dashboard-bg-animation {
+  z-index: 0;
+}
+
+.app > .main-content .dashboard-bg-animation::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 250px;
+  top: 20%;
+  left: 10%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(232, 121, 168, 0.15),
+    rgba(255, 182, 193, 0.25),
+    transparent
+  );
+  filter: blur(35px);
+  transform: rotate(-25deg);
+  animation: aurora12 14s ease-in-out infinite alternate;
+}
+
+@keyframes aurora12 {
+  0% {
+    transform: translate(-100px, 50px) rotate(-25deg);
+  }
+  100% {
+    transform: translate(180px, -60px) rotate(20deg);
+  }
+}
+
+/* 2. ROTATING LIGHT RINGS */
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  width: 140px;
+  height: 140px;
+  top: 20%;
+  left: 55%;
+  border: 2px solid rgba(232, 121, 168, 0.18);
+  border-radius: 50%;
+  animation: ring12 18s linear infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  width: 90px;
+  height: 90px;
+  top: 55%;
+  left: 75%;
+  border: 2px dashed rgba(201, 79, 133, 0.2);
+  border-radius: 50%;
+  animation: ring12 12s linear infinite reverse;
+}
+
+@keyframes ring12 {
+  from {
+    transform: rotate(0deg) scale(0.8);
+  }
+  to {
+    transform: rotate(360deg) scale(1.2);
+  }
+}
+
+/* 3. FLOATING DIAMONDS */
+.app > .main-content .dashboard-bg-animation span:nth-child(3),
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  background: rgba(232, 121, 168, 0.18);
+  animation: diamond12 9s ease-in-out infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  top: 35%;
+  left: 30%;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  bottom: 15%;
+  right: 20%;
+  animation-delay: 3s;
+}
+
+@keyframes diamond12 {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0);
+    opacity: 0.3;
+  }
+  50% {
+    transform: rotate(180deg) translateY(-45px);
+    opacity: 0.85;
+  }
+}
+
+/* 4. MOVING LIGHT BEAM */
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  width: 3px;
+  height: 200px;
+  top: 25%;
+  left: 65%;
+  border-radius: 10px;
+  background: linear-gradient(
+    transparent,
+    rgba(232, 121, 168, 0.5),
+    transparent
+  );
+  animation: beam12 7s ease-in-out infinite;
+}
+
+@keyframes beam12 {
+  0%, 100% {
+    transform: translateY(40px) rotate(25deg);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-70px) rotate(-25deg);
+    opacity: 0.9;
+  }
+}
+
+/* 5. SOFT LIGHT FLASH */
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  width: 180px;
+  height: 180px;
+  bottom: 10%;
+  left: 10%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 182, 193, 0.25),
+    transparent 70%
+  );
+  animation: lightPulse12 6s ease-in-out infinite;
+}
+
+@keyframes lightPulse12 {
+  0%, 100% {
+    transform: scale(0.7);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.9;
+  }
+}
+/* ==========================================
+   EMS BACKGROUND ANIMATION PACK 13
+   ========================================== */
+
+/* 1. MOVING GRID */
+.app > .main-content .dashboard-bg-animation {
+  background-image:
+    linear-gradient(rgba(232,121,168,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232,121,168,0.045) 1px, transparent 1px);
+
+  background-size: 55px 55px;
+  animation: gridMove13 25s linear infinite;
+}
+
+@keyframes gridMove13 {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 110px 110px;
+  }
+}
+
+/* 2. GLOWING CROSS PARTICLES */
+.app > .main-content .dashboard-bg-animation::before {
+  content: "+       ✦       +        ✧       +";
+  position: absolute;
+  inset: 10% 0 auto 5%;
+  width: 90%;
+  height: 70%;
+  font-size: 32px;
+  letter-spacing: 55px;
+  line-height: 150px;
+  color: rgba(201,79,133,0.24);
+  pointer-events: none;
+  animation: starsMove13 12s ease-in-out infinite alternate;
+}
+
+@keyframes starsMove13 {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translate(35px, 45px);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-20px, 80px);
+    opacity: 0.4;
+  }
+}
+
+/* 3. FLOATING WAVE LINES */
+.app > .main-content .dashboard-bg-animation::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 180px;
+  left: -10%;
+  top: 48%;
+  border-top: 2px solid rgba(232,121,168,0.15);
+  border-radius: 50%;
+  box-shadow:
+    0 -15px 0 rgba(232,121,168,0.06),
+    0 -30px 0 rgba(232,121,168,0.04),
+    0 -45px 0 rgba(201,79,133,0.04);
+  animation: waveMove13 10s ease-in-out infinite alternate;
+}
+
+@keyframes waveMove13 {
+  0% {
+    transform: translateX(-40px) rotate(-5deg);
+  }
+  100% {
+    transform: translateX(40px) rotate(5deg);
+  }
+}
+
+/* 4. FLOATING MINI SQUARES */
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  width: 18px;
+  height: 18px;
+  top: 25%;
+  left: 12%;
+  border: 2px solid rgba(201,79,133,0.25);
+  border-radius: 4px;
+  animation: squareMove13 8s infinite ease-in-out;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  width: 25px;
+  height: 25px;
+  top: 65%;
+  right: 15%;
+  border: 2px solid rgba(232,121,168,0.3);
+  border-radius: 5px;
+  animation: squareMove13 11s infinite ease-in-out reverse;
+}
+
+@keyframes squareMove13 {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-65px) rotate(90deg);
+    opacity: 0.9;
+  }
+}
+
+/* 5. PINK GLOW SPOTLIGHT */
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  width: 240px;
+  height: 240px;
+  top: 5%;
+  right: 5%;
+  background: radial-gradient(
+    circle,
+    rgba(232,121,168,0.16),
+    transparent 70%
+  );
+  animation: spotlight13 9s ease-in-out infinite alternate;
+}
+
+@keyframes spotlight13 {
+  from {
+    transform: scale(0.7);
+    opacity: 0.4;
+  }
+  to {
+    transform: scale(1.4);
+    opacity: 1;
+  }
+}
+
+/* 6. FLOATING MINI CIRCLES */
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  width: 9px;
+  height: 9px;
+  top: 45%;
+  left: 45%;
+  background: rgba(201,79,133,0.4);
+  box-shadow: 0 0 20px rgba(232,121,168,0.5);
+  animation: circleMove13 6s infinite ease-in-out;
+}
+
+@keyframes circleMove13 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(60px, -70px) scale(2);
+  }
+}
+/* ======================================
+   PREMIUM ROSE MOTION BACKGROUND 14
+   ====================================== */
+
+.app > .main-content {
+  background:
+    linear-gradient(
+      125deg,
+      #fff7fa 0%,
+      #fff0f5 35%,
+      #fffafd 65%,
+      #ffeaf2 100%
+    );
+
+  background-size: 300% 300%;
+  animation: roseGradient14 18s ease infinite;
+}
+
+@keyframes roseGradient14 {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* DIAGONAL LIGHT STREAKS */
+.app > .main-content .dashboard-bg-animation {
+  background-image: repeating-linear-gradient(
+    125deg,
+    transparent 0px,
+    transparent 100px,
+    rgba(232,121,168,0.055) 102px,
+    transparent 105px
+  );
+
+  background-size: 250% 250%;
+  animation: streakMove14 22s linear infinite;
+}
+
+@keyframes streakMove14 {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 500px 300px;
+  }
+}
+
+/* FLOATING GLASS SHAPES */
+.app > .main-content .dashboard-bg-animation span:nth-child(1),
+.app > .main-content .dashboard-bg-animation span:nth-child(3),
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.65),
+    rgba(232,121,168,0.16)
+  );
+
+  border: 1px solid rgba(232,121,168,0.18);
+  box-shadow: 0 10px 35px rgba(201,79,133,0.09);
+  border-radius: 18px;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  width: 65px;
+  height: 65px;
+  top: 18%;
+  left: 12%;
+  animation: glassFloat14 10s ease-in-out infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  width: 95px;
+  height: 95px;
+  top: 60%;
+  right: 15%;
+  animation: glassFloat14 13s ease-in-out infinite reverse;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  width: 45px;
+  height: 45px;
+  bottom: 12%;
+  left: 40%;
+  animation: glassFloat14 9s ease-in-out infinite;
+}
+
+@keyframes glassFloat14 {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-35px) rotate(25deg);
+    opacity: 0.85;
+  }
+}
+
+/* GLOWING LIGHT SPOTS */
+.app > .main-content .dashboard-bg-animation span:nth-child(2),
+.app > .main-content .dashboard-bg-animation span:nth-child(4),
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(232,121,168,0.4),
+    rgba(232,121,168,0.05) 45%,
+    transparent 70%
+  );
+  filter: blur(3px);
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  width: 150px;
+  height: 150px;
+  top: 8%;
+  right: 20%;
+  animation: glowFloat14 8s ease-in-out infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  width: 180px;
+  height: 180px;
+  bottom: 5%;
+  left: 15%;
+  animation: glowFloat14 12s ease-in-out infinite reverse;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  width: 100px;
+  height: 100px;
+  top: 45%;
+  left: 55%;
+  animation: glowFloat14 10s ease-in-out infinite;
+}
+
+@keyframes glowFloat14 {
+  0%, 100% {
+    transform: translate(0, 0) scale(0.8);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translate(35px, -30px) scale(1.3);
+    opacity: 0.9;
+  }
+}
+/* =========================================
+   PREMIUM DIGITAL UNIVERSE - PACK 15
+   ========================================= */
+
+.app > .main-content {
+  position: relative;
+  isolation: isolate;
+}
+
+/* 1. DIGITAL DOT MATRIX */
+.app > .main-content .dashboard-bg-animation {
+  background-image:
+    radial-gradient(rgba(201, 79, 133, 0.16) 1px, transparent 1.5px);
+  background-size: 28px 28px;
+  animation: digitalMatrix15 35s linear infinite;
+}
+
+@keyframes digitalMatrix15 {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 280px 280px;
+  }
+}
+
+/* 2. NEON LIGHT TRAIL */
+.app > .main-content .dashboard-bg-animation::before {
+  content: "";
+  position: absolute;
+  width: 70%;
+  height: 2px;
+  top: 25%;
+  left: -80%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(232, 121, 168, 0.8),
+    rgba(255,255,255,0.9),
+    transparent
+  );
+  box-shadow: 0 0 18px rgba(232,121,168,0.5);
+  animation: neonTrail15 9s ease-in-out infinite;
+}
+
+@keyframes neonTrail15 {
+  0% {
+    transform: translateX(0) rotate(15deg);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(180%) rotate(15deg);
+    opacity: 0;
+  }
+}
+
+/* 3. ROTATING GRADIENT SHAPE */
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  width: 100px;
+  height: 100px;
+  top: 20%;
+  left: 15%;
+  border: 2px solid rgba(232,121,168,0.25);
+  border-radius: 30% 70% 65% 35%;
+  box-shadow: 0 0 25px rgba(232,121,168,0.12);
+  animation: shapeRotate15 14s linear infinite;
+}
+
+@keyframes shapeRotate15 {
+  0% {
+    transform: rotate(0deg) scale(0.8);
+    border-radius: 30% 70% 65% 35%;
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+    border-radius: 65% 35% 30% 70%;
+  }
+  100% {
+    transform: rotate(360deg) scale(0.8);
+    border-radius: 30% 70% 65% 35%;
+  }
+}
+
+/* 4. PULSING STAR POINTS */
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  width: 12px;
+  height: 12px;
+  top: 45%;
+  right: 20%;
+  background: #e879a8;
+  box-shadow:
+    0 0 10px rgba(232,121,168,0.8),
+    0 0 25px rgba(232,121,168,0.5);
+  animation: starPulse15 3s ease-in-out infinite;
+}
+
+@keyframes starPulse15 {
+  0%, 100% {
+    transform: scale(0.5);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 1;
+  }
+}
+
+/* 5. MOVING DIAGONAL WAVE */
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  width: 240px;
+  height: 80px;
+  bottom: 20%;
+  left: 35%;
+  border-top: 2px solid rgba(232,121,168,0.22);
+  border-radius: 50%;
+  transform: rotate(-25deg);
+  animation: diagonalWave15 7s ease-in-out infinite alternate;
+}
+
+@keyframes diagonalWave15 {
+  from {
+    transform: translateX(-35px) rotate(-25deg);
+  }
+  to {
+    transform: translateX(45px) rotate(25deg);
+  }
+}
+
+/* 6. FLOATING LIGHT TRAIL */
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  width: 5px;
+  height: 110px;
+  top: 55%;
+  left: 70%;
+  border-radius: 10px;
+  background: linear-gradient(
+    transparent,
+    rgba(232,121,168,0.65),
+    transparent
+  );
+  animation: lightTrail15 8s ease-in-out infinite;
+}
+
+@keyframes lightTrail15 {
+  0%, 100% {
+    transform: translateY(35px) rotate(30deg);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-55px) rotate(-30deg);
+    opacity: 1;
+  }
+}
+
+/* 7. CORNER GLOW */
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  width: 220px;
+  height: 220px;
+  top: -70px;
+  right: -60px;
+  background: radial-gradient(
+    circle,
+    rgba(232,121,168,0.22),
+    transparent 70%
+  );
+  animation: cornerGlow15 8s ease-in-out infinite alternate;
+}
+
+@keyframes cornerGlow15 {
+  from {
+    transform: scale(0.7);
+    opacity: 0.3;
+  }
+  to {
+    transform: scale(1.4);
+    opacity: 0.9;
+  }
+}
+
+/* 8. BOTTOM GLOW */
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  width: 250px;
+  height: 150px;
+  bottom: -50px;
+  left: 25%;
+  background: radial-gradient(
+    ellipse,
+    rgba(201,79,133,0.18),
+    transparent 70%
+  );
+  animation: bottomGlow15 11s ease-in-out infinite alternate;
+}
+
+@keyframes bottomGlow15 {
+  from {
+    transform: translateX(-50px);
+    opacity: 0.3;
+  }
+  to {
+    transform: translateX(80px);
+    opacity: 0.9;
+  }
+}
+/* =========================================
+   LUXURY FLOWING BACKGROUND - PACK 16
+   ========================================= */
+
+.app > .main-content {
+  background: linear-gradient(
+    135deg,
+    #fff8fb,
+    #ffedf4,
+    #fffafd,
+    #fce8f1
+  );
+  background-size: 300% 300%;
+  animation: luxuryBg16 20s ease infinite;
+}
+
+@keyframes luxuryBg16 {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* FLOWING SILK WAVES */
+.app > .main-content .dashboard-bg-animation {
+  background-image:
+    repeating-radial-gradient(
+      ellipse at 20% 40%,
+      transparent 0,
+      transparent 35px,
+      rgba(232,121,168,.07) 37px,
+      transparent 40px
+    );
+  background-size: 600px 450px;
+  animation: silkWave16 24s ease-in-out infinite alternate;
+}
+
+@keyframes silkWave16 {
+  0% {
+    background-position: 0 0;
+    transform: skewY(-2deg);
+  }
+  100% {
+    background-position: 250px 150px;
+    transform: skewY(2deg);
+  }
+}
+
+/* AURORA CURTAIN */
+.app > .main-content .dashboard-bg-animation::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(232,121,168,.10) 35%,
+    rgba(255,255,255,.55) 42%,
+    rgba(201,79,133,.07) 50%,
+    transparent 65%
+  );
+  filter: blur(30px);
+  animation: auroraCurtain16 15s ease-in-out infinite alternate;
+}
+
+@keyframes auroraCurtain16 {
+  0% {
+    transform: translateX(-20%) rotate(-8deg);
+  }
+  100% {
+    transform: translateX(20%) rotate(8deg);
+  }
+}
+
+/* MOVING HORIZON LIGHT */
+.app > .main-content .dashboard-bg-animation::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 120px;
+  left: -10%;
+  bottom: 15%;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(232,121,168,.09),
+    rgba(255,255,255,.35),
+    transparent
+  );
+  filter: blur(20px);
+  animation: horizon16 9s ease-in-out infinite alternate;
+}
+
+@keyframes horizon16 {
+  0% {
+    transform: translateY(40px) scaleX(.8);
+    opacity: .3;
+  }
+  100% {
+    transform: translateY(-40px) scaleX(1.2);
+    opacity: .9;
+  }
+}
+
+/* FLOATING LIGHT RIBBONS */
+.app > .main-content .dashboard-bg-animation span:nth-child(1),
+.app > .main-content .dashboard-bg-animation span:nth-child(2),
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  position: absolute;
+  width: 260px;
+  height: 3px;
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201,79,133,.45),
+    rgba(255,255,255,.9),
+    transparent
+  );
+  box-shadow: 0 0 15px rgba(232,121,168,.25);
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  top: 25%;
+  left: 10%;
+  animation: ribbon16 10s ease-in-out infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  top: 60%;
+  right: 5%;
+  animation: ribbon16 13s ease-in-out infinite reverse;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  bottom: 15%;
+  left: 35%;
+  animation: ribbon16 16s ease-in-out infinite;
+}
+
+@keyframes ribbon16 {
+  0%, 100% {
+    transform: translate(0,0) rotate(-15deg);
+    opacity: .25;
+  }
+  50% {
+    transform: translate(70px,-40px) rotate(15deg);
+    opacity: .9;
+  }
+}
+
+/* SOFT LIGHT RAIN */
+.app > .main-content .dashboard-bg-animation span:nth-child(4),
+.app > .main-content .dashboard-bg-animation span:nth-child(5),
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  width: 2px;
+  height: 55px;
+  background: linear-gradient(
+    transparent,
+    rgba(232,121,168,.45),
+    transparent
+  );
+  border-radius: 10px;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  top: 10%;
+  left: 30%;
+  animation: lightRain16 7s linear infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  top: 35%;
+  left: 65%;
+  animation: lightRain16 9s linear infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  top: 15%;
+  right: 15%;
+  animation: lightRain16 11s linear infinite;
+}
+
+@keyframes lightRain16 {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  50% {
+    opacity: .8;
+  }
+  to {
+    transform: translateY(250px);
+    opacity: 0;
+  }
+}
+/* =========================================
+   PREMIUM TECH BACKGROUND - PACK 17
+   ========================================= */
+
+.app > .main-content {
+  position: relative;
+  isolation: isolate;
+}
+
+/* 1. HEXAGON PATTERN */
+.app > .main-content .dashboard-bg-animation {
+  background-image:
+    linear-gradient(30deg, rgba(232,121,168,.07) 12%, transparent 12.5%, transparent 87%, rgba(232,121,168,.07) 87.5%),
+    linear-gradient(150deg, rgba(232,121,168,.07) 12%, transparent 12.5%, transparent 87%, rgba(232,121,168,.07) 87.5%),
+    linear-gradient(30deg, rgba(232,121,168,.07) 12%, transparent 12.5%, transparent 87%, rgba(232,121,168,.07) 87.5%);
+  background-size: 70px 120px;
+  animation: hexMove17 25s linear infinite;
+}
+
+@keyframes hexMove17 {
+  from { background-position: 0 0; }
+  to { background-position: 140px 240px; }
+}
+
+/* 2. CIRCUIT ENERGY LINE */
+.app > .main-content .dashboard-bg-animation::before {
+  content: "";
+  position: absolute;
+  width: 75%;
+  height: 2px;
+  top: 32%;
+  left: -80%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201,79,133,.8),
+    #fff,
+    rgba(232,121,168,.8),
+    transparent
+  );
+  box-shadow: 0 0 18px rgba(232,121,168,.5);
+  animation: circuit17 11s linear infinite;
+}
+
+@keyframes circuit17 {
+  from {
+    transform: translateX(0) rotate(12deg);
+    opacity: 0;
+  }
+  20%, 80% { opacity: 1; }
+  to {
+    transform: translateX(220%) rotate(12deg);
+    opacity: 0;
+  }
+}
+
+/* 3. FLOATING GEOMETRIC SHAPES */
+.app > .main-content .dashboard-bg-animation span:nth-child(1),
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  width: 65px;
+  height: 65px;
+  border: 2px solid rgba(201,79,133,.22);
+  background: rgba(255,255,255,.15);
+  animation: geometry17 12s ease-in-out infinite;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  top: 18%;
+  left: 18%;
+  border-radius: 12px;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  bottom: 15%;
+  right: 18%;
+  border-radius: 50% 10% 50% 10%;
+  animation-delay: 2s;
+}
+
+@keyframes geometry17 {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: .3;
+  }
+  50% {
+    transform: translateY(-45px) rotate(135deg);
+    opacity: .9;
+  }
+}
+
+/* 4. SCANNING LIGHT */
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  position: absolute;
+  width: 3px;
+  height: 180px;
+  top: 20%;
+  left: 50%;
+  background: linear-gradient(
+    transparent,
+    rgba(232,121,168,.6),
+    transparent
+  );
+  animation: scan17 7s ease-in-out infinite;
+}
+
+@keyframes scan17 {
+  0%, 100% {
+    transform: translateY(-35px) rotate(20deg);
+    opacity: .2;
+  }
+  50% {
+    transform: translateY(100px) rotate(-20deg);
+    opacity: 1;
+  }
+}
+
+/* 5. ENERGY WAVE */
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  position: absolute;
+  width: 320px;
+  height: 100px;
+  top: 65%;
+  left: 35%;
+  border-top: 3px solid rgba(232,121,168,.25);
+  border-radius: 50%;
+  box-shadow: 0 -8px 15px rgba(232,121,168,.08);
+  animation: energy17 8s ease-in-out infinite alternate;
+}
+
+@keyframes energy17 {
+  from {
+    transform: translateX(-45px) rotate(-15deg);
+  }
+  to {
+    transform: translateX(45px) rotate(15deg);
+  }
+}
+
+/* 6. NEON CORNER LIGHT */
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  right: 5%;
+  top: 5%;
+  background: radial-gradient(
+    circle,
+    rgba(232,121,168,.2),
+    transparent 70%
+  );
+  animation: neon17 6s ease-in-out infinite alternate;
+}
+
+@keyframes neon17 {
+  from {
+    transform: scale(.7);
+    opacity: .3;
+  }
+  to {
+    transform: scale(1.4);
+    opacity: .9;
+  }
+}
+
+/* 7. DIGITAL PULSE */
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  position: absolute;
+  width: 180px;
+  height: 2px;
+  bottom: 25%;
+  left: 10%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201,79,133,.6),
+    transparent
+  );
+  animation: pulse17 5s ease-in-out infinite;
+}
+
+@keyframes pulse17 {
+  0%, 100% {
+    transform: scaleX(.3);
+    opacity: .2;
+  }
+  50% {
+    transform: scaleX(1.5);
+    opacity: .9;
+  }
+}
+/* ==========================================
+   DREAMY PINK BACKGROUND - PACK 18
+   ========================================== */
+
+.app > .main-content {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(
+    120deg,
+    #fff8fb,
+    #fff0f6,
+    #fffafd,
+    #fceaf2
+  );
+}
+
+/* DREAMY MIST */
+.app > .main-content .dashboard-bg-animation {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* SILK CURTAIN */
+.app > .main-content .dashboard-bg-animation::before {
+  content: "";
+  position: absolute;
+  width: 130%;
+  height: 65%;
+  top: -15%;
+  left: -15%;
+  background: linear-gradient(
+    115deg,
+    transparent 15%,
+    rgba(232,121,168,.10) 30%,
+    rgba(255,255,255,.65) 45%,
+    rgba(201,79,133,.08) 55%,
+    transparent 75%
+  );
+  filter: blur(24px);
+  animation: silkCurtain18 16s ease-in-out infinite alternate;
+}
+
+@keyframes silkCurtain18 {
+  0% {
+    transform: translateX(-12%) skewX(-10deg);
+  }
+  100% {
+    transform: translateX(12%) skewX(10deg);
+  }
+}
+
+/* MOVING MIST */
+.app > .main-content .dashboard-bg-animation::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 40%;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(232,121,168,.12),
+    rgba(255,255,255,.03),
+    transparent
+  );
+  filter: blur(25px);
+  animation: mist18 10s ease-in-out infinite alternate;
+}
+
+@keyframes mist18 {
+  from {
+    transform: translateY(35px);
+    opacity: .3;
+  }
+  to {
+    transform: translateY(-35px);
+    opacity: .9;
+  }
+}
+
+/* SHIMMERING LIGHT */
+.app > .main-content .dashboard-bg-animation span:nth-child(1) {
+  position: absolute;
+  width: 300px;
+  height: 2px;
+  top: 25%;
+  left: 10%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.95),
+    rgba(232,121,168,.5),
+    transparent
+  );
+  box-shadow: 0 0 18px rgba(232,121,168,.3);
+  animation: shimmer18 8s ease-in-out infinite;
+}
+
+@keyframes shimmer18 {
+  0%, 100% {
+    transform: translateX(-50px) rotate(-20deg);
+    opacity: .2;
+  }
+  50% {
+    transform: translateX(100px) rotate(10deg);
+    opacity: 1;
+  }
+}
+
+/* FLOATING SOFT PARTICLES */
+.app > .main-content .dashboard-bg-animation span:nth-child(2),
+.app > .main-content .dashboard-bg-animation span:nth-child(3),
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  border-radius: 50%;
+  background: rgba(232,121,168,.18);
+  filter: blur(5px);
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(2) {
+  width: 55px;
+  height: 55px;
+  top: 30%;
+  right: 15%;
+  animation: mistParticle18 9s infinite ease-in-out;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(3) {
+  width: 85px;
+  height: 85px;
+  bottom: 15%;
+  left: 20%;
+  animation: mistParticle18 13s infinite ease-in-out reverse;
+}
+
+.app > .main-content .dashboard-bg-animation span:nth-child(4) {
+  width: 35px;
+  height: 35px;
+  top: 65%;
+  right: 40%;
+  animation: mistParticle18 11s infinite ease-in-out;
+}
+
+@keyframes mistParticle18 {
+  0%, 100% {
+    transform: translate(0, 0);
+    opacity: .25;
+  }
+  50% {
+    transform: translate(45px, -55px);
+    opacity: .8;
+  }
+}
+
+/* BOTTOM LIGHT FLOW */
+.app > .main-content .dashboard-bg-animation span:nth-child(5) {
+  position: absolute;
+  width: 75%;
+  height: 3px;
+  bottom: 18%;
+  left: 12%;
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201,79,133,.3),
+    rgba(255,255,255,.9),
+    transparent
+  );
+  animation: bottomFlow18 12s ease-in-out infinite alternate;
+}
+
+@keyframes bottomFlow18 {
+  from {
+    transform: translateX(-35px) scaleX(.7);
+    opacity: .2;
+  }
+  to {
+    transform: translateX(35px) scaleX(1.2);
+    opacity: .9;
+  }
+}
+
+/* SOFT GLOW */
+.app > .main-content .dashboard-bg-animation span:nth-child(6) {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  top: 35%;
+  left: 45%;
+  background: radial-gradient(
+    circle,
+    rgba(232,121,168,.13),
+    transparent 70%
+  );
+  animation: softGlow18 9s ease-in-out infinite alternate;
+}
+
+@keyframes softGlow18 {
+  from {
+    transform: scale(.65);
+    opacity: .3;
+  }
+  to {
+    transform: scale(1.4);
+    opacity: .9;
+  }
+}
+/* =========================================
+   PREMIUM PINK AURORA WAVE BACKGROUND
+========================================= */
+
+.main-content {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #fff5f9 !important;
+}
+
+.main-content::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    z-index: 0;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at 20% 30%,
+            rgba(255, 105, 165, 0.30),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 75% 40%,
+            rgba(255, 180, 210, 0.45),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 50% 85%,
+            rgba(232, 121, 168, 0.25),
+            transparent 45%
+        );
+
+    filter: blur(35px);
+    animation: pinkAuroraWave 12s ease-in-out infinite alternate;
+}
+
+.main-content > * {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes pinkAuroraWave {
+    0% {
+        transform: translate(-5%, -3%) scale(1);
+    }
+
+    50% {
+        transform: translate(5%, 4%) scale(1.12);
+    }
+
+    100% {
+        transform: translate(-3%, 6%) scale(1.05);
+    }
+}
+/* REMOVE OLD DASHBOARD BACKGROUND EFFECTS */
+.dashboard-bg-animation,
+.extra-pink-background {
+    display: none !important;
+}
+
+/* NEW PREMIUM PINK AURORA */
+.main-content {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #fff5f9 !important;
+}
+
+.main-content::before {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    z-index: 0;
+    pointer-events: none;
+
+    background:
+        radial-gradient(ellipse at 20% 30%, #ff9fc5 0%, transparent 45%),
+        radial-gradient(ellipse at 80% 70%, #ffc5dc 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 50%, #ffe4ef 0%, transparent 55%);
+
+    filter: blur(45px);
+
+    animation: newPinkAurora 10s ease-in-out infinite alternate;
+}
+
+@keyframes newPinkAurora {
+    0% {
+        transform: translate(-8%, -5%) scale(1);
+    }
+
+    50% {
+        transform: translate(8%, 5%) scale(1.2);
+    }
+
+    100% {
+        transform: translate(-5%, 8%) scale(1.1);
+    }
+}
+
+.main-content > * {
+    position: relative;
+    z-index: 1;
+}
+/* ==========================================
+   PREMIUM PINK FLOATING AURORA BACKGROUND
+========================================== */
+
+.main-content {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #fff7fa,
+        #fff0f5,
+        #ffe8f1
+    ) !important;
+}
+
+/* Moving Pink Light */
+.main-content::before {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    top: -180px;
+    left: -150px;
+
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(232, 121, 168, 0.28),
+        rgba(255, 192, 215, 0.12),
+        transparent 70%
+    );
+
+    filter: blur(35px);
+    pointer-events: none;
+    z-index: 0;
+
+    animation: pinkLightOne 12s ease-in-out infinite alternate;
+}
+
+/* Second Floating Light */
+.main-content::after {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    right: -150px;
+    bottom: -180px;
+
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 145, 190, 0.30),
+        rgba(255, 215, 230, 0.12),
+        transparent 70%
+    );
+
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: 0;
+
+    animation: pinkLightTwo 15s ease-in-out infinite alternate;
+}
+
+/* Light Movement One */
+@keyframes pinkLightOne {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(180px, 100px) scale(1.2);
+    }
+
+    100% {
+        transform: translate(80px, 220px) scale(0.9);
+    }
+}
+
+/* Light Movement Two */
+@keyframes pinkLightTwo {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(-150px, -100px) scale(1.15);
+    }
+
+    100% {
+        transform: translate(-80px, -200px) scale(0.95);
+    }
+}
+
+/* Keep Dashboard Content Above Background */
+.main-content > * {
+    position: relative;
+    z-index: 1;
+}

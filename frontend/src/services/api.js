@@ -1,10 +1,10 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5000/api"
+    baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api"
 });
 
-// Automatically attach JWT token to every API request
+// Automatically attach JWT token
 API.interceptors.request.use(
     (config) => {
         const token = localStorage.getItem("token");
@@ -20,7 +20,7 @@ API.interceptors.request.use(
     }
 );
 
-// GET EMPLOYEES - Search, Filter, Pagination, Sorting
+// GET EMPLOYEES
 export const getEmployees = (params = {}) =>
     API.get("/employees", { params });
 
